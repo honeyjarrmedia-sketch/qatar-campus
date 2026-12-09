@@ -402,8 +402,8 @@ class FaraFeeTable(unittest.TestCase):
         ])
         rows = x._page_rows(page, "14. (a) RECEIPTS-MONIES")
         self.assertEqual(rows, [
-            {"principal_as_printed": "Synthetic Ministry", "amount_usd": 14160.0},
-            {"principal_as_printed": "Synthetic Agency", "amount_usd": 4678.64},
+            {"principal_as_printed": "Synthetic Ministry", "amount_usd": 14160.0, "date_as_printed": "07/06/2026"},
+            {"principal_as_printed": "Synthetic Agency", "amount_usd": 4678.64, "date_as_printed": "07/06/2026"},
         ])
 
     def test_appendix_page_yields_nothing(self):
@@ -444,8 +444,8 @@ class FaraFeeNameHandling(unittest.TestCase):
         ])
         rows = x._page_rows(page, "14. (a) RECEIPTS-MONIES")
         self.assertEqual(rows, [
-            {"principal_as_printed": "Government of the Synthetic State", "amount_usd": 1000.0},
-            {"principal_as_printed": "Government of the Synthetic State", "amount_usd": 2000.0},
+            {"principal_as_printed": "Government of the Synthetic State", "amount_usd": 1000.0, "date_as_printed": "07/06/2026"},
+            {"principal_as_printed": "Government of the Synthetic State", "amount_usd": 2000.0, "date_as_printed": "08/06/2026"},
         ])
 
     def test_significant_word_match_is_used_only_when_unique(self):
@@ -474,7 +474,8 @@ class FaraFeeScannedHeadings(unittest.TestCase):
             (349, [("$", 496), ("45,000.00", 518)]),
         ])
         self.assertEqual(x._page_rows(page, "14 (a) RECEIPTS-MONIES"),
-                         [{"principal_as_printed": "Synthetic Embassy", "amount_usd": 45000.0}])
+                         [{"principal_as_printed": "Synthetic Embassy", "amount_usd": 45000.0,
+                           "date_as_printed": "08/01/2025"}])
 
     def test_a_page_without_an_amount_column_is_not_read(self):
         from pipeline import extract_fara_fees as x
@@ -522,16 +523,19 @@ class FaraFeeDoubleCounting(unittest.TestCase):
 
     def test_a_repeated_line_in_one_statement_is_counted_once(self):
         from pipeline import extract_fara_fees as x
-        rows = [{"principal_as_printed": "Synthetic Holdings", "amount_usd": 658761.29},
-                {"principal_as_printed": "Synthetic Holdings", "amount_usd": 452536.24},
-                {"principal_as_printed": "Synthetic Holdings", "amount_usd": 658761.29}]
-        seen, unique, dropped = set(), [], 0
-        for row in rows:                      # the rule extract_pdf applies
-            key = (row["principal_as_printed"], row["amount_usd"])
-            if key in seen:
-                dropped += 1
-                continue
-            seen.add(key)
-            unique.append(row)
+        d = "09/01/2023"
+        rows = [{"principal_as_printed": "Synthetic Holdings", "amount_usd": 658761.29, "date_as_printed": d},
+                {"principal_as_printed": "Synthetic Holdings", "amount_usd": 452536.24, "date_as_printed": d},
+                {"principal_as_printed": "Synthetic Holdings", "amount_usd": 658761.29, "date_as_printed": d}]
+        unique, dropped = x.drop_repeated_lines(rows)
         self.assertEqual(dropped, 1)
         self.assertEqual(sum(r["amount_usd"] for r in unique), 1111297.53)
+
+    def test_equal_payments_on_different_dates_are_all_kept(self):
+        from pipeline import extract_fara_fees as x
+        rows = [{"principal_as_printed": "Synthetic Foundation", "amount_usd": 30000.0, "date_as_printed": "06/30/2020"},
+                {"principal_as_printed": "Synthetic Foundation", "amount_usd": 32500.0, "date_as_printed": "07/20/2020"},
+                {"principal_as_printed": "Synthetic Foundation", "amount_usd": 30000.0, "date_as_printed": "09/02/2020"}]
+        unique, dropped = x.drop_repeated_lines(rows)
+        self.assertEqual(dropped, 0)
+        self.assertEqual(sum(r["amount_usd"] for r in unique), 92500.0)

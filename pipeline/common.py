@@ -153,6 +153,13 @@ def title_country(raw: str) -> str:
     return " ".join(out)
 
 
+def display_country(raw: str) -> str:
+    """Name shown for a non-featured country string (see config.COUNTRY_MERGES)."""
+    from . import config
+    key = " ".join((raw or "").upper().split())
+    return config.COUNTRY_MERGES.get(key) or config.COUNTRY_DISPLAY.get(key) or title_country(raw)
+
+
 def parse_mdy(value: str):
     """MM/DD/YYYY -> YYYY-MM-DD. Returns None if empty or unparseable."""
     v = (value or "").strip()

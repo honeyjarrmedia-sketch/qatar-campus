@@ -154,9 +154,30 @@ def _page_rows(page, page_text: str) -> list:
                              "implausible": True})
             continue
         last_named = name
+        dates = [d for w in line if w["x1"] <= cols["amount_x0"] for d in DATE.findall(w["text"])]
         rows.append({"principal_as_printed": _tidy_printed(name),
-                     "amount_usd": round(value, 2)})
+                     "amount_usd": round(value, 2),
+                     "date_as_printed": dates[0] if dates else ""})
     return rows
+
+
+def drop_repeated_lines(rows: list) -> tuple:
+    """Drop a line read twice within one statement.
+
+    An identical principal, date and amount is the same line repeated (a
+    continuation page or a second copy of the form). Equal amounts on
+    different dates are separate payments: monthly retainers often repeat
+    to the cent, so the date is part of the key.
+    """
+    seen, unique, dropped = set(), [], 0
+    for row in rows:
+        key = (row["principal_as_printed"], row["amount_usd"], row.get("date_as_printed", ""))
+        if key in seen:
+            dropped += 1
+            continue
+        seen.add(key)
+        unique.append(row)
+    return unique, dropped
 
 
 def extract_pdf(path, url: str) -> dict:
@@ -210,18 +231,9 @@ def extract_pdf(path, url: str) -> dict:
                 result["pages_with_table"].append(nxt + 1)
                 result["rows"].extend(rows)
                 nxt += 1
-        # The same line read twice is dropped: within one statement an
-        # identical principal and amount on a continuation page is the
-        # table's header row repeating, not a second payment.
-        seen, unique = set(), []
-        for row in result["rows"]:
-            key = (row["principal_as_printed"], row["amount_usd"])
-            if key in seen:
-                result["duplicate_lines_dropped"] = result.get("duplicate_lines_dropped", 0) + 1
-                continue
-            seen.add(key)
-            unique.append(row)
-        result["rows"] = unique
+        result["rows"], dropped = drop_repeated_lines(result["rows"])
+        if dropped:
+            result["duplicate_lines_dropped"] = dropped
         if result["rows"]:
             result["outcome"] = "extracted"
         elif any(APPENDIX.search(texts[i]) for i in pages):
@@ -300,6 +312,7 @@ def run(country_code: str = "QA") -> dict:
 
     outcomes, fee_records, unmatched, other_countries = Counter(), [], [], []
     implausible, duplicates = [], 0
+    id_seen = Counter()
     samples, SAMPLE_PER_OUTCOME = defaultdict(list), 6
     for doc in docs:
         path = config.ROOT / doc["path"]
@@ -314,6 +327,9 @@ def run(country_code: str = "QA") -> dict:
         if res["outcome"] != "extracted" and len(samples[res["outcome"]]) < SAMPLE_PER_OUTCOME:
             samples[res["outcome"]].append({"url": res["url"], "text": _section_text(path)})
         period = res["period_ending"] or doc.get("date")
+        period_label = (f"six months ending {period}" if res["period_ending"]
+                        else f"statement filed {period} (period end not legible on the form)"
+                        if period else "")
         regnum = doc["regnum"]
         known = by_reg.get(regnum, {})
         for row in res["rows"]:
@@ -353,6 +369,10 @@ def run(country_code: str = "QA") -> dict:
                 continue
             rec_id = "farafee-" + short_hash(
                 f"{regnum}|{printed}|{period}|{row['amount_usd']}|{res['url']}", 12)
+            # Equal payments on one statement share a hash; number the repeats.
+            id_seen[rec_id] += 1
+            if id_seen[rec_id] > 1:
+                rec_id = f"{rec_id}-{id_seen[rec_id]}"
             fee_records.append({
                 "id": rec_id,
                 "country": match["country"],
@@ -371,7 +391,7 @@ def run(country_code: str = "QA") -> dict:
                 "year_end": None,
                 "date_start": period,
                 "date_end": None,
-                "period": f"six months ending {period}" if period else "",
+                "period": period_label,
                 "purpose": "",
                 "purpose_detail": (
                     f"Printed on the statement as \"{row['principal_as_printed']}\" on page "

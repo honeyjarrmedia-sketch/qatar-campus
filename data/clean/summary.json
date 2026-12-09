@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:37:34Z",
+ "generated_at": "2026-12-09T20:03:23Z",
  "sources": {
   "fara": {
    "included": true,
@@ -47,8 +47,8 @@
   }
  },
  "records_by_confidence": {
-  "verified": 129738,
-  "partial": 7700,
+  "verified": 129739,
+  "partial": 7699,
   "derived": 127
  },
  "records_with_amount": 118395,

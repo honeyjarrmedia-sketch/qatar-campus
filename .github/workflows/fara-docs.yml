@@ -62,6 +62,10 @@ jobs:
           python -m pipeline.run fees --country ${{ steps.cfg.outputs.country }}
           python -m pipeline.run clean
           python -m pipeline.run site
+      - name: Dump words of the statements listed in pipeline/.debug-pdfs
+        if: always()
+        continue-on-error: true
+        run: test -f pipeline/.debug-pdfs && python tests/dump_pdf_words.py || true
       - name: Discard the PDFs
         if: always()
         run: rm -rf raw/fara_docs

@@ -11,7 +11,7 @@ import datetime as dt
 from collections import Counter, defaultdict
 
 from . import config
-from .common import read_json, short_hash, slugify, title_country, write_json
+from .common import read_json, short_hash, slugify, title_country, display_country, write_json
 
 REQUIRED = ["OPEID", "School Name", "State", "Transaction Type",
             "Foreign Government Source", "Attribution Country", "Amount",
@@ -110,7 +110,7 @@ def run() -> dict:
         date = receipt or start
         records.append({
             "id": rec_id,
-            "country": config.FEATURED[cc]["name"] if cc else title_country(raw_country),
+            "country": config.FEATURED[cc]["name"] if cc else display_country(raw_country),
             "country_code": cc or "",
             "country_as_filed": raw_country,
             "featured": bool(cc),

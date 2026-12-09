@@ -14,7 +14,7 @@ from collections import Counter, defaultdict
 
 from . import config
 from .common import (norm_header, norm_name, parse_mdy, read_json, short_hash,
-                     slugify, title_country, write_json)
+                     slugify, title_country, display_country, write_json)
 
 # Expected columns, as normalised header -> accepted spellings.
 FP_COLS = {
@@ -211,7 +211,7 @@ def run() -> dict:
 
         records.append({
             "id": rec_id,
-            "country": config.FEATURED[cc]["name"] if cc else title_country(raw_country),
+            "country": config.FEATURED[cc]["name"] if cc else display_country(raw_country),
             "country_code": cc or "",
             "country_as_filed": raw_country,
             "featured": bool(cc),

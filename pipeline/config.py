@@ -47,6 +47,19 @@ FARA_REVIEW_FRAGMENTS = [
     "HONG KONG", "MACA", "TAIWAN",
 ]
 
+# Non-featured country strings shown under one name. The filed string is
+# always kept in "country_as_filed". Decided 2026-12-09: England, Britain,
+# Great Britain and United Kingdom are shown as "United Kingdom". Scotland,
+# Wales and Northern Ireland are not merged; USSR is kept separate from Russia.
+COUNTRY_MERGES = {
+    "ENGLAND": "United Kingdom",
+    "BRITAIN": "United Kingdom",
+    "GREAT BRITAIN": "United Kingdom",
+    "UNITED KINGDOM": "United Kingdom",
+}
+# Display spelling for filed strings that title-casing would garble.
+COUNTRY_DISPLAY = {"USSR": "USSR"}
+
 # "all" keeps every country in the FARA bulk file in the database.
 # "featured" keeps only the five featured countries.
 FARA_SCOPE = "all"
