@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-16T22:09:32Z",
+ "generated_at": "2026-12-09T17:37:34Z",
  "sources": {
   "fara": {
    "included": true,
-   "records": 17789
+   "records": 17808
   },
   "lda": {
    "included": true,
-   "records": 2479
+   "records": 2478
   },
   "sec117": {
    "included": true,
@@ -18,20 +18,20 @@
    "records": 127
   }
  },
- "records_total": 137547,
- "records_featured": 20208,
+ "records_total": 137565,
+ "records_featured": 20209,
  "featured_records_by_source_and_country": {
   "fara": {
+   "Qatar": 133,
    "Turkey": 200,
    "Saudi Arabia": 276,
    "China": 278,
-   "Qatar": 131,
    "Russia": 248
   },
   "lda": {
    "China": 1484,
    "Turkey": 237,
-   "Russia": 514,
+   "Russia": 513,
    "Saudi Arabia": 135,
    "Qatar": 109
   },
@@ -47,12 +47,12 @@
   }
  },
  "records_by_confidence": {
-  "verified": 129721,
-  "partial": 7699,
+  "verified": 129738,
+  "partial": 7700,
   "derived": 127
  },
- "records_with_amount": 118396,
- "entities": 7914,
+ "records_with_amount": 118395,
+ "entities": 7921,
  "connections": 287,
  "year_range": [
   1942,

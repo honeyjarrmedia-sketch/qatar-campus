@@ -1,19 +1,19 @@
 {
- "distinct_filings_downloaded": 2475,
+ "distinct_filings_downloaded": 2474,
  "filings_with_no_featured_link_after_local_check": 0,
- "records": 2479,
- "records_superseded_by_later_report": 117,
- "records_with_amount": 1119,
+ "records": 2478,
+ "records_superseded_by_later_report": 116,
+ "records_with_amount": 1118,
  "records_by_country": {
   "China": 1484,
   "Turkey": 237,
-  "Russia": 514,
+  "Russia": 513,
   "Saudi Arabia": 135,
   "Qatar": 109
  },
  "filing_types": {
   "RR": 499,
-  "MMY": 38,
+  "MMY": 37,
   "YYY": 32,
   "MTY": 12,
   "Q2Y": 124,

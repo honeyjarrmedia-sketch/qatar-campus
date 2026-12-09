@@ -9234,6 +9234,18 @@
   "in_registrants_file": true
  },
  {
+  "entity_id": "fara-7802",
+  "slug": "bimot-digital-ltd-fara-7802",
+  "name": "Bimot Digital Ltd.",
+  "source": "FARA",
+  "registration_number": "7802",
+  "registration_date": "2026-11-20",
+  "termination_date": null,
+  "city": "Tel Aviv",
+  "state": "",
+  "in_registrants_file": true
+ },
+ {
   "entity_id": "sec117-00283600",
   "slug": "binghamton-university-sec117-00283600",
   "name": "Binghamton University",
@@ -10708,6 +10720,18 @@
   "in_registrants_file": true
  },
  {
+  "entity_id": "fara-7799",
+  "slug": "bpcm-nyc-ltd-fara-7799",
+  "name": "BPCM NYC, LTD.",
+  "source": "FARA",
+  "registration_number": "7799",
+  "registration_date": "2026-11-20",
+  "termination_date": null,
+  "city": "Brooklyn",
+  "state": "NY",
+  "in_registrants_file": true
+ },
+ {
   "entity_id": "fara-1406",
   "slug": "brackman-arnold-c-fara-1406",
   "name": "Brackman, Arnold C.",
@@ -11033,7 +11057,7 @@
   "registration_number": "7293",
   "registration_date": "2023-07-12",
   "termination_date": null,
-  "city": "Muskego",
+  "city": "Sun Prairie",
   "state": "WI",
   "in_registrants_file": true
  },
@@ -30386,6 +30410,18 @@
   "countries_in_source": 3
  },
  {
+  "entity_id": "fara-7801",
+  "slug": "fortson-blalock-turner-germany-fara-7801",
+  "name": "Fortson Blalock Turner & Germany",
+  "source": "FARA",
+  "registration_number": "7801",
+  "registration_date": "2026-11-20",
+  "termination_date": null,
+  "city": "Atlanta",
+  "state": "GA",
+  "in_registrants_file": true
+ },
+ {
   "entity_id": "fara-2232",
   "slug": "forum-group-ltd-fara-2232",
   "name": "Forum Group, Ltd.",
@@ -31815,6 +31851,18 @@
   "termination_date": "2000-11-01",
   "city": "Wilmington",
   "state": "DE",
+  "in_registrants_file": true
+ },
+ {
+  "entity_id": "fara-7810",
+  "slug": "friess-katherine-fara-7810",
+  "name": "Friess, Katherine",
+  "source": "FARA",
+  "registration_number": "7810",
+  "registration_date": "2026-12-07",
+  "termination_date": null,
+  "city": "Vail",
+  "state": "CO",
   "in_registrants_file": true
  },
  {
@@ -39612,6 +39660,18 @@
   "in_registrants_file": true
  },
  {
+  "entity_id": "fara-7796",
+  "slug": "horizons-global-solutions-fara-7796",
+  "name": "Horizons Global Solutions",
+  "source": "FARA",
+  "registration_number": "7796",
+  "registration_date": "2026-11-13",
+  "termination_date": null,
+  "city": "Huntsville",
+  "state": "AL",
+  "in_registrants_file": true
+ },
+ {
   "entity_id": "fara-4625",
   "slug": "horst-frisch-inc-fara-4625",
   "name": "Horst & Frisch, Inc.",
@@ -46693,8 +46753,8 @@
  },
  {
   "entity_id": "lda-21563",
-  "slug": "kilpatrick-townsend-and-stockton-lda-21563",
-  "name": "KILPATRICK TOWNSEND AND STOCKTON",
+  "slug": "kilpatrick-townsend-stockton-lda-21563",
+  "name": "KILPATRICK TOWNSEND & STOCKTON",
   "source": "LDA",
   "registration_number": "21563",
   "house_registrant_id": 32080,
@@ -49886,7 +49946,7 @@
   "source": "FARA",
   "registration_number": "7636",
   "registration_date": "2025-08-22",
-  "termination_date": null,
+  "termination_date": "2025-08-22",
   "city": "Austin",
   "state": "TX",
   "in_registrants_file": true
@@ -60460,7 +60520,7 @@
   "source": "FARA",
   "registration_number": "7287",
   "registration_date": "2023-06-26",
-  "termination_date": null,
+  "termination_date": "2026-06-29",
   "city": "Marrakech",
   "state": "",
   "in_registrants_file": true
@@ -60691,6 +60751,18 @@
   "termination_date": "1998-12-31",
   "city": "Boston",
   "state": "MA",
+  "in_registrants_file": true
+ },
+ {
+  "entity_id": "fara-7805",
+  "slug": "narrative-llc-fara-7805",
+  "name": "Narrative LLC",
+  "source": "FARA",
+  "registration_number": "7805",
+  "registration_date": "2026-11-23",
+  "termination_date": null,
+  "city": "Richmond",
+  "state": "VA",
   "in_registrants_file": true
  },
  {
@@ -62008,7 +62080,7 @@
   "source": "FARA",
   "registration_number": "7712",
   "registration_date": "2026-04-06",
-  "termination_date": null,
+  "termination_date": "2026-04-06",
   "city": "Washington",
   "state": "DC",
   "in_registrants_file": true
@@ -63344,7 +63416,7 @@
   "source": "FARA",
   "registration_number": "5769",
   "registration_date": "2006-09-19",
-  "termination_date": "2006-09-19",
+  "termination_date": "2008-08-01",
   "city": "Southhampton",
   "state": "NY",
   "in_registrants_file": true
@@ -66472,7 +66544,7 @@
   "source": "FARA",
   "registration_number": "6815",
   "registration_date": "2020-04-10",
-  "termination_date": null,
+  "termination_date": "2026-09-30",
   "city": "Washington",
   "state": "DC",
   "in_registrants_file": true
@@ -69614,7 +69686,7 @@
   "source": "FARA",
   "registration_number": "7557",
   "registration_date": "2025-03-20",
-  "termination_date": null,
+  "termination_date": "2025-06-14",
   "city": "Boca Raton",
   "state": "FL",
   "in_registrants_file": true
@@ -76286,7 +76358,7 @@
   "source": "FARA",
   "registration_number": "7674",
   "registration_date": "2025-12-05",
-  "termination_date": null,
+  "termination_date": "2026-06-30",
   "city": "Washington",
   "state": "DC",
   "in_registrants_file": true
@@ -78808,7 +78880,7 @@
   "source": "FARA",
   "registration_number": "7578",
   "registration_date": "2025-04-24",
-  "termination_date": null,
+  "termination_date": "2026-06-23",
   "city": "Arlington",
   "state": "VA",
   "in_registrants_file": true
@@ -84672,6 +84744,18 @@
   "in_registrants_file": true
  },
  {
+  "entity_id": "fara-7808",
+  "slug": "the-ragnar-group-llc-fara-7808",
+  "name": "The Ragnar Group, LLC",
+  "source": "FARA",
+  "registration_number": "7808",
+  "registration_date": "2026-11-24",
+  "termination_date": null,
+  "city": "Richmond",
+  "state": "VA",
+  "in_registrants_file": true
+ },
+ {
   "entity_id": "fara-7340",
   "slug": "the-space-trader-llc-fara-7340",
   "name": "The Space Trader, LLC",
@@ -89146,7 +89230,7 @@
   "source": "FARA",
   "registration_number": "7338",
   "registration_date": "2023-10-22",
-  "termination_date": null,
+  "termination_date": "2026-10-26",
   "city": "Chatham",
   "state": "NJ",
   "in_registrants_file": true
@@ -90042,7 +90126,7 @@
   "source": "FARA",
   "registration_number": "7594",
   "registration_date": "2025-05-20",
-  "termination_date": null,
+  "termination_date": "2026-04-30",
   "city": "Highland Park",
   "state": "IL",
   "in_registrants_file": true

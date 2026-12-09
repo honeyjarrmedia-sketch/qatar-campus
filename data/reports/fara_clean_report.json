@@ -1,21 +1,21 @@
 {
- "rows_in_foreign_principals_file": 17789,
- "rows_in_registrants_file": 7108,
- "rows_in_document_index": 154818,
+ "rows_in_foreign_principals_file": 17808,
+ "rows_in_registrants_file": 7115,
+ "rows_in_document_index": 155185,
  "malformed_rows_skipped": {
   "registrants": 0,
   "foreign_principals": 0,
   "registrant_docs": 0
  },
  "unparseable_dates": 0,
- "records": 17789,
- "records_with_exhibit_link": 10091,
- "records_with_fallback_link": 7698,
+ "records": 17808,
+ "records_with_exhibit_link": 10109,
+ "records_with_fallback_link": 7699,
  "featured_records_by_country": {
+  "Qatar": 133,
   "Turkey": 200,
   "Saudi Arabia": 276,
   "China": 278,
-  "Qatar": 131,
   "Russia": 248
  },
  "columns_found": {

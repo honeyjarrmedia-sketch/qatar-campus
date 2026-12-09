@@ -4,48 +4,48 @@
    "key": "registrants",
    "url": "https://efile.fara.gov/bulk/zip/FARA_All_Registrants.csv.zip",
    "path": "raw/fara/FARA_All_Registrants.csv.zip",
-   "retrieved_at": "2026-11-16T08:08:53Z",
+   "retrieved_at": "2026-12-09T17:16:06Z",
    "status": "ok",
-   "bytes": 248388,
-   "sha256": "69aae146a5a3bea5b342c95c049af6e62f28376dd406d6298d79dc3a65d77d99"
+   "bytes": 248683,
+   "sha256": "e8b9cf198d47c1282468633d1c117a9ca68da06a5a1722237ce05bc20feadffe"
   },
   {
    "key": "foreign_principals",
    "url": "https://efile.fara.gov/bulk/zip/FARA_All_ForeignPrincipals.csv.zip",
    "path": "raw/fara/FARA_All_ForeignPrincipals.csv.zip",
-   "retrieved_at": "2026-11-16T08:08:53Z",
+   "retrieved_at": "2026-12-09T17:16:06Z",
    "status": "ok",
-   "bytes": 704082,
-   "sha256": "4282a5f3c4292039e1452cb8020f729110b03ace1ac5668d2f7aa4f8e929aa10"
+   "bytes": 704900,
+   "sha256": "ead86e852061f9091db561f113748e1bc250d4810e1d4ecef925612bac7f72ce"
   },
   {
    "key": "registrant_docs",
    "url": "https://efile.fara.gov/bulk/zip/FARA_All_RegistrantDocs.csv.zip",
    "path": "raw/fara/FARA_All_RegistrantDocs.csv.zip",
-   "retrieved_at": "2026-11-16T08:08:53Z",
+   "retrieved_at": "2026-12-09T17:16:06Z",
    "status": "ok",
-   "bytes": 3250577,
-   "sha256": "1abc5ff3dc50ea9c5e88ccf0cb3a3d3f7cc72612fbcc39d8f3b4584fa5b3572b"
+   "bytes": 3258016,
+   "sha256": "c97f970503d62b59b63742fac04521ee1bf0c3dc24f9756ff704264929bb9d17"
   },
   {
    "key": "short_forms",
    "url": "https://efile.fara.gov/bulk/zip/FARA_All_ShortForms.csv.zip",
    "path": "raw/fara/FARA_All_ShortForms.csv.zip",
-   "retrieved_at": "2026-11-16T08:08:53Z",
+   "retrieved_at": "2026-12-09T17:16:06Z",
    "status": "ok",
-   "bytes": 942065,
-   "sha256": "767c94050c753bcf9aaa2a4cc04c6f6b1a42fbfb8b99a3b2db24df68e5655854"
+   "bytes": 943306,
+   "sha256": "974af540c338c4d4bd34f8f1db4cbbcbc7a2a415e6964a78a2c5961a3605e2d4"
   }
  ],
  "lda": [
   {
-   "unfiltered_count": 2004201
+   "unfiltered_count": 2005052
   },
   {
    "filter": "client_country",
    "country_code": "QA",
    "url": "https://lda.gov/api/v1/filings/?client_country=QA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:08:59Z",
+   "retrieved_at": "2026-12-09T17:16:11Z",
    "api_count": 90,
    "status": "ok",
    "saved": 90,
@@ -56,7 +56,7 @@
    "filter": "client_ppb_country",
    "country_code": "QA",
    "url": "https://lda.gov/api/v1/filings/?client_ppb_country=QA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:09:18Z",
+   "retrieved_at": "2026-12-09T17:16:32Z",
    "api_count": 90,
    "status": "ok",
    "saved": 90,
@@ -67,7 +67,7 @@
    "filter": "foreign_entity_country",
    "country_code": "QA",
    "url": "https://lda.gov/api/v1/filings/?foreign_entity_country=QA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:09:40Z",
+   "retrieved_at": "2026-12-09T17:16:52Z",
    "api_count": 32,
    "status": "ok",
    "saved": 32,
@@ -78,7 +78,7 @@
    "filter": "affiliated_organization_country",
    "country_code": "QA",
    "url": "https://lda.gov/api/v1/filings/?affiliated_organization_country=QA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:09:49Z",
+   "retrieved_at": "2026-12-09T17:17:02Z",
    "api_count": 9,
    "status": "ok",
    "saved": 9,
@@ -89,7 +89,7 @@
    "filter": "foreign_entity_ppb_country",
    "country_code": "QA",
    "url": "https://lda.gov/api/v1/filings/?foreign_entity_ppb_country=QA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:09:54Z",
+   "retrieved_at": "2026-12-09T17:17:07Z",
    "api_count": 31,
    "status": "ok",
    "saved": 31,
@@ -100,49 +100,49 @@
    "filter": "affiliated_organization_ppb_country",
    "country_code": "QA",
    "url": "https://lda.gov/api/v1/filings/?affiliated_organization_ppb_country=QA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:10:03Z",
-   "api_count": 2004201,
+   "retrieved_at": "2026-12-09T17:17:16Z",
+   "api_count": 2005052,
    "status": "skipped",
-   "note": "filter appears to be ignored by the API (count 2004201 vs 2004201 unfiltered)"
+   "note": "filter appears to be ignored by the API (count 2005052 vs 2005052 unfiltered)"
   },
   {
    "filter": "client_country",
    "country_code": "CN",
    "url": "https://lda.gov/api/v1/filings/?client_country=CN&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:10:09Z",
+   "retrieved_at": "2026-12-09T17:17:22Z",
    "api_count": 1160,
    "status": "ok",
    "saved": 1160,
    "path": "raw/lda/CN/client_country.jsonl.gz",
-   "sha256": "2239359a20af783fde3a0f17fc923bcbe4a50e6cfc7773b7f60201949bf1902b"
+   "sha256": "a2a428745e8b91747e5443dfdfd4612a16df3c51ff7b85f3fcabe77e7aeaab9f"
   },
   {
    "filter": "client_ppb_country",
    "country_code": "CN",
    "url": "https://lda.gov/api/v1/filings/?client_ppb_country=CN&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:14:12Z",
+   "retrieved_at": "2026-12-09T17:21:18Z",
    "api_count": 1147,
    "status": "ok",
    "saved": 1147,
    "path": "raw/lda/CN/client_ppb_country.jsonl.gz",
-   "sha256": "ca9fc6ee05873e7b89af245484ef30ac20ceb6f6c865c504fa488c29bb6a85fb"
+   "sha256": "d170b1403eb752fe30965e8b9b056ea52487661918080f4edd2e5ec9cdc64434"
   },
   {
    "filter": "foreign_entity_country",
    "country_code": "CN",
    "url": "https://lda.gov/api/v1/filings/?foreign_entity_country=CN&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:18:05Z",
+   "retrieved_at": "2026-12-09T17:25:11Z",
    "api_count": 541,
    "status": "ok",
    "saved": 541,
    "path": "raw/lda/CN/foreign_entity_country.jsonl.gz",
-   "sha256": "1ad170c32d375e05b84bd0bd32388855a2e19fbe54b0d3dc5536338e5ab6c88c"
+   "sha256": "849334eeef6777d2d8af916cfc61ffa41397cb8da248f9ca6319091089b94f35"
   },
   {
    "filter": "affiliated_organization_country",
    "country_code": "CN",
    "url": "https://lda.gov/api/v1/filings/?affiliated_organization_country=CN&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:20:01Z",
+   "retrieved_at": "2026-12-09T17:27:06Z",
    "api_count": 35,
    "status": "ok",
    "saved": 35,
@@ -153,60 +153,60 @@
    "filter": "foreign_entity_ppb_country",
    "country_code": "CN",
    "url": "https://lda.gov/api/v1/filings/?foreign_entity_ppb_country=CN&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:20:12Z",
+   "retrieved_at": "2026-12-09T17:27:16Z",
    "api_count": 562,
    "status": "ok",
    "saved": 562,
    "path": "raw/lda/CN/foreign_entity_ppb_country.jsonl.gz",
-   "sha256": "6fec888ced2acaecf63632360e717c2f0ae80dd61b7863dabfb9d8051d966783"
+   "sha256": "aacf47fbaa550ca980549159f5f97ea74f0d42ab4b4cc147e56283c7944a8920"
   },
   {
    "filter": "affiliated_organization_ppb_country",
    "country_code": "CN",
    "url": "https://lda.gov/api/v1/filings/?affiliated_organization_ppb_country=CN&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:22:17Z",
-   "api_count": 2004201,
+   "retrieved_at": "2026-12-09T17:29:23Z",
+   "api_count": 2005052,
    "status": "skipped",
-   "note": "filter appears to be ignored by the API (count 2004201 vs 2004201 unfiltered)"
+   "note": "filter appears to be ignored by the API (count 2005052 vs 2005052 unfiltered)"
   },
   {
    "filter": "client_country",
    "country_code": "RU",
    "url": "https://lda.gov/api/v1/filings/?client_country=RU&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:22:23Z",
+   "retrieved_at": "2026-12-09T17:29:29Z",
    "api_count": 438,
    "status": "ok",
    "saved": 438,
    "path": "raw/lda/RU/client_country.jsonl.gz",
-   "sha256": "fdfb51b90d58210f03edc1a5324662f99f7b1642c167ad38bc9cd516647f3f00"
+   "sha256": "3b4bd16e352e866ce2833285864204d021fe08135100b76c3049123db32eb389"
   },
   {
    "filter": "client_ppb_country",
    "country_code": "RU",
    "url": "https://lda.gov/api/v1/filings/?client_ppb_country=RU&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:23:54Z",
+   "retrieved_at": "2026-12-09T17:31:00Z",
    "api_count": 427,
    "status": "ok",
    "saved": 427,
    "path": "raw/lda/RU/client_ppb_country.jsonl.gz",
-   "sha256": "8107bc28a9e2ef6dd2934534e9cae90404774f50d96e318cbd917a3b68fa3423"
+   "sha256": "dcf142f54d11cc9b42effafe4903f66fccf7daa22752ab41bd20f7243a1f7465"
   },
   {
    "filter": "foreign_entity_country",
    "country_code": "RU",
    "url": "https://lda.gov/api/v1/filings/?foreign_entity_country=RU&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:25:25Z",
+   "retrieved_at": "2026-12-09T17:32:32Z",
    "api_count": 133,
    "status": "ok",
    "saved": 133,
    "path": "raw/lda/RU/foreign_entity_country.jsonl.gz",
-   "sha256": "7b37cd1bb0613e663aa5ba8e179c228f4d39a24e62f475a4dfeb04e1e02eb294"
+   "sha256": "9c326e52e6281949a213b2546ace33aa97e541b6e565c58b088cc0ff7aa26412"
   },
   {
    "filter": "affiliated_organization_country",
    "country_code": "RU",
    "url": "https://lda.gov/api/v1/filings/?affiliated_organization_country=RU&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:25:57Z",
+   "retrieved_at": "2026-12-09T17:33:03Z",
    "api_count": 5,
    "status": "ok",
    "saved": 5,
@@ -217,49 +217,49 @@
    "filter": "foreign_entity_ppb_country",
    "country_code": "RU",
    "url": "https://lda.gov/api/v1/filings/?foreign_entity_ppb_country=RU&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:26:01Z",
+   "retrieved_at": "2026-12-09T17:33:08Z",
    "api_count": 129,
    "status": "ok",
    "saved": 129,
    "path": "raw/lda/RU/foreign_entity_ppb_country.jsonl.gz",
-   "sha256": "3076346a3e4c52f1d59abb31bd56922903b34acf4f5b29aa0c9aab98b8ef4836"
+   "sha256": "9317a0e379f74a2aa6b7d4f9904f9aad560a132f35d218f44cbd0cb7ec0b2394"
   },
   {
    "filter": "affiliated_organization_ppb_country",
    "country_code": "RU",
    "url": "https://lda.gov/api/v1/filings/?affiliated_organization_ppb_country=RU&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:26:32Z",
-   "api_count": 2004201,
+   "retrieved_at": "2026-12-09T17:33:39Z",
+   "api_count": 2005052,
    "status": "skipped",
-   "note": "filter appears to be ignored by the API (count 2004201 vs 2004201 unfiltered)"
+   "note": "filter appears to be ignored by the API (count 2005052 vs 2005052 unfiltered)"
   },
   {
    "filter": "client_country",
    "country_code": "SA",
    "url": "https://lda.gov/api/v1/filings/?client_country=SA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:26:37Z",
+   "retrieved_at": "2026-12-09T17:33:45Z",
    "api_count": 115,
    "status": "ok",
    "saved": 115,
    "path": "raw/lda/SA/client_country.jsonl.gz",
-   "sha256": "9d2631065e33ed36ce0cb180ec0eb48c61264aeba8381a873b920e4abf6f528c"
+   "sha256": "6df5e1a258aec7262b1534fc457afbca3a62e92da85cef72a333a8effa5032b9"
   },
   {
    "filter": "client_ppb_country",
    "country_code": "SA",
    "url": "https://lda.gov/api/v1/filings/?client_ppb_country=SA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:27:02Z",
+   "retrieved_at": "2026-12-09T17:34:09Z",
    "api_count": 115,
    "status": "ok",
    "saved": 115,
    "path": "raw/lda/SA/client_ppb_country.jsonl.gz",
-   "sha256": "65a7bc01b61760e6808c8bb0c3045cfdce35b61ef3be1531acdb135d3f29e340"
+   "sha256": "3302abc38ae700fd09d8707ba37effcfb1f445bddcbda5ca06184b66acc4139f"
   },
   {
    "filter": "foreign_entity_country",
    "country_code": "SA",
    "url": "https://lda.gov/api/v1/filings/?foreign_entity_country=SA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:27:26Z",
+   "retrieved_at": "2026-12-09T17:34:36Z",
    "api_count": 48,
    "status": "ok",
    "saved": 48,
@@ -270,7 +270,7 @@
    "filter": "affiliated_organization_country",
    "country_code": "SA",
    "url": "https://lda.gov/api/v1/filings/?affiliated_organization_country=SA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:27:37Z",
+   "retrieved_at": "2026-12-09T17:34:47Z",
    "api_count": 0,
    "status": "ok",
    "saved": 0,
@@ -281,7 +281,7 @@
    "filter": "foreign_entity_ppb_country",
    "country_code": "SA",
    "url": "https://lda.gov/api/v1/filings/?foreign_entity_ppb_country=SA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:27:42Z",
+   "retrieved_at": "2026-12-09T17:34:51Z",
    "api_count": 46,
    "status": "ok",
    "saved": 46,
@@ -292,38 +292,38 @@
    "filter": "affiliated_organization_ppb_country",
    "country_code": "SA",
    "url": "https://lda.gov/api/v1/filings/?affiliated_organization_ppb_country=SA&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:27:54Z",
-   "api_count": 2004201,
+   "retrieved_at": "2026-12-09T17:35:01Z",
+   "api_count": 2005052,
    "status": "skipped",
-   "note": "filter appears to be ignored by the API (count 2004201 vs 2004201 unfiltered)"
+   "note": "filter appears to be ignored by the API (count 2005052 vs 2005052 unfiltered)"
   },
   {
    "filter": "client_country",
    "country_code": "TR",
    "url": "https://lda.gov/api/v1/filings/?client_country=TR&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:27:59Z",
+   "retrieved_at": "2026-12-09T17:35:07Z",
    "api_count": 207,
    "status": "ok",
    "saved": 207,
    "path": "raw/lda/TR/client_country.jsonl.gz",
-   "sha256": "6a18060a9fd0df7479df42f2a1e12e67b64a08cb24d855875061968dbfbcfe24"
+   "sha256": "4871b32a551e820b699413838baf56d91b22fe3557e6a81bd6a8cacd723e2dc6"
   },
   {
    "filter": "client_ppb_country",
    "country_code": "TR",
    "url": "https://lda.gov/api/v1/filings/?client_ppb_country=TR&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:28:45Z",
+   "retrieved_at": "2026-12-09T17:35:52Z",
    "api_count": 180,
    "status": "ok",
    "saved": 180,
    "path": "raw/lda/TR/client_ppb_country.jsonl.gz",
-   "sha256": "a97444e55020177308e44bf65a01598f393cd33aad37210dcf7683cbeb2fbb79"
+   "sha256": "06afb46c4d0a0f72604475aca045d1dd09451e5769c9faf260336348ec1c5a0c"
   },
   {
    "filter": "foreign_entity_country",
    "country_code": "TR",
    "url": "https://lda.gov/api/v1/filings/?foreign_entity_country=TR&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:29:24Z",
+   "retrieved_at": "2026-12-09T17:36:34Z",
    "api_count": 44,
    "status": "ok",
    "saved": 44,
@@ -334,7 +334,7 @@
    "filter": "affiliated_organization_country",
    "country_code": "TR",
    "url": "https://lda.gov/api/v1/filings/?affiliated_organization_country=TR&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:29:34Z",
+   "retrieved_at": "2026-12-09T17:36:45Z",
    "api_count": 1,
    "status": "ok",
    "saved": 1,
@@ -345,7 +345,7 @@
    "filter": "foreign_entity_ppb_country",
    "country_code": "TR",
    "url": "https://lda.gov/api/v1/filings/?foreign_entity_ppb_country=TR&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:29:38Z",
+   "retrieved_at": "2026-12-09T17:36:49Z",
    "api_count": 44,
    "status": "ok",
    "saved": 44,
@@ -356,10 +356,10 @@
    "filter": "affiliated_organization_ppb_country",
    "country_code": "TR",
    "url": "https://lda.gov/api/v1/filings/?affiliated_organization_ppb_country=TR&page_size=25&ordering=dt_posted",
-   "retrieved_at": "2026-11-16T08:29:49Z",
-   "api_count": 2004201,
+   "retrieved_at": "2026-12-09T17:36:59Z",
+   "api_count": 2005052,
    "status": "skipped",
-   "note": "filter appears to be ignored by the API (count 2004201 vs 2004201 unfiltered)"
+   "note": "filter appears to be ignored by the API (count 2005052 vs 2005052 unfiltered)"
   }
  ],
  "sec117": [
@@ -367,7 +367,7 @@
    "key": "complete_through_2025-02-28",
    "url": "https://fsapartners.ed.gov/sites/default/files/2025-05/Sec117PublicRecordsCompleteFeb2025.xlsx",
    "path": "raw/sec117/Sec117PublicRecordsCompleteFeb2025.xlsx",
-   "retrieved_at": "2026-11-16T08:29:50Z",
+   "retrieved_at": "2026-12-09T17:37:01Z",
    "status": "ok",
    "bytes": 9337605,
    "sha256": "a4e70dab99b1e7ab113bf3b701ac9cd00838e490a853d163a7135b46e4402949"
