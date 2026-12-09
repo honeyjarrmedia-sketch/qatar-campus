@@ -406,6 +406,17 @@ class FaraFeeTable(unittest.TestCase):
             {"principal_as_printed": "Synthetic Agency", "amount_usd": 4678.64, "date_as_printed": "07/06/2026"},
         ])
 
+    def test_a_row_whose_words_straddle_a_line_edge_is_read(self):
+        from pipeline import extract_fara_fees as x
+        page = self._page([
+            self.HEADER,
+            (262.3, [("Synthetic", 73), ("Foundation", 118), ("09/02/2020", 174)]),
+            (262.6, [("Payment", 334), ("$30,000.00", 448)]),
+        ])
+        rows = x._page_rows(page, "14. (a) RECEIPTS-MONIES")
+        self.assertEqual([(r["amount_usd"], r["date_as_printed"]) for r in rows],
+                         [(30000.0, "09/02/2020")])
+
     def test_appendix_page_yields_nothing(self):
         from pipeline import extract_fara_fees as x
         page = self._page([

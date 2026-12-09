@@ -41,12 +41,20 @@ DATE = re.compile(r"\b[0-9]{1,2}/[0-9]{1,2}/[0-9]{2,4}\b")
 
 
 def _lines(words, tol=3.0):
-    """Group words into printed lines by their vertical position."""
-    out = defaultdict(list)
-    for w in words:
-        key = round(w["top"] / tol)
-        out[key].append(w)
-    return [(k * tol, sorted(v, key=lambda w: w["x0"])) for k, v in sorted(out.items())]
+    """Group words into printed lines by their vertical position.
+
+    Words join the current line while they sit within tol points of its first
+    word. Fixed buckets (round(top / tol)) split a line whose words straddle a
+    bucket edge: on a real statement a row's date sat at 261.4 and its amount
+    at 262.1, the row fell into two lines and neither was read as a payment.
+    """
+    out = []
+    for w in sorted(words, key=lambda w: (w["top"], w["x0"])):
+        if out and w["top"] - out[-1][0] <= tol:
+            out[-1][1].append(w)
+        else:
+            out.append((w["top"], [w]))
+    return [(top, sorted(v, key=lambda w: w["x0"])) for top, v in out]
 
 
 def _heading(word: str, target: str) -> bool:
