@@ -1,6 +1,6 @@
 {
- "records": 137565,
- "featured_records": 20209,
+ "records": 137592,
+ "featured_records": 20236,
  "other_records": 117356,
  "countries": 293,
  "year_range": [
@@ -8,11 +8,11 @@
   2026
  ],
  "qatar_default_view": {
-  "fees_total": 14403041.68,
-  "fees_n": 127,
+  "fees_total": 15273014.18,
+  "fees_n": 154,
   "university_total": 6572557546.35,
   "university_n": 1223,
-  "count": 1590,
+  "count": 1617,
   "registrants": 108,
   "principals": 68,
   "filings": 107,
@@ -20,11 +20,11 @@
   "income_n": 29
  },
  "data_file_bytes": {
-  "connections.json": 33371,
-  "summary.json": 3258,
-  "records-csv.zip": 5114808,
-  "index.json": 17305,
   "entity_countries.json": 168202,
+  "summary.json": 3258,
+  "records-csv.zip": 5115161,
+  "connections.json": 33371,
+  "index.json": 17305,
   "country/ (largest)": "united-kingdom.json 4,378,650",
   "country/ (files)": 293
  },

@@ -1,25 +1,25 @@
 {
  "country_code": "QA",
- "statements_read": 814,
+ "statements_read": 845,
  "outcomes": {
+  "table says: see appendix (not parsed)": 306,
+  "extracted": 97,
   "no text layer (scanned image)": 5,
-  "extracted": 95,
-  "table says: see appendix (not parsed)": 292,
-  "no payment lines found in the table": 413,
-  "no Item 14(a) section found in the text": 8,
+  "no payment lines found in the table": 427,
+  "no Item 14(a) section found in the text": 9,
   "unreadable pdf: Unexpected EOF": 1
  },
- "fee_records": 127,
- "amount_total": 14403041.68,
+ "fee_records": 154,
+ "amount_total": 15273014.18,
  "by_country": {
-  "Qatar": 14403041.68
+  "Qatar": 15273014.18
  },
- "lines_not_matched_to_a_principal": 116,
- "amount_not_matched": 544096518.01,
- "repeated_lines_dropped": 53,
+ "lines_not_matched_to_a_principal": 131,
+ "amount_not_matched": 545982678.01,
+ "repeated_lines_dropped": 2,
  "lines_too_large_to_be_a_payment": 1,
- "lines_for_other_countries_not_published": 190,
- "amount_for_other_countries": 952474782.4,
+ "lines_for_other_countries_not_published": 216,
+ "amount_for_other_countries": 954412103.83,
  "other_countries_seen": [
   "Australia",
   "British Virgin Islands",
