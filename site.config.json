@@ -1,15 +1,15 @@
 {
   "brand_name": "Qatar Campus",
   "brand_tagline": "Public records tracker",
-  "site_url": "",
+  "site_url": "https://qatarcampus.com",
   "contact_email": "hello@zionismrevival.com",
   "footer_credit": "Built by the team behind ZionismRevival",
   "meta_description": "A searchable record of foreign agent registrations, lobbying filings and university gift and contract reports in the United States, drawn from Justice Department, Lobbying Disclosure Act and Department of Education records. Every row links to its government source.",
   "commentary_html": "",
   "changelog": [
     {
-      "date": "",
-      "text": ""
+      "date": "2026-12-09",
+      "text": "First public release. Data refreshed from all three sources. England, Britain, Great Britain and United Kingdom filings shown together as United Kingdom. FARA payment reader corrected after spot checks against the filings: equal payments on different dates, and rows printed slightly out of line, are now counted."
     }
   ]
 }

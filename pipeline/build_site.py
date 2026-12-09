@@ -127,7 +127,7 @@ def big_money(n: float) -> str:
 
 
 def stat_html(label, value, foot, exact=None) -> str:
-    extra = (f'<div class="stat-exact">{esc(money(exact))} exactly</div>'
+    extra = (f'<div class="stat-exact">{esc("${:,.2f}".format(exact))} exactly</div>'
              if exact is not None and abs(exact) >= 1e6 else "")
     return (f'<div class="card stat"><div class="label">{esc(label)}</div>'
             f'<div class="stat-value">{esc(value)}</div>{extra}'

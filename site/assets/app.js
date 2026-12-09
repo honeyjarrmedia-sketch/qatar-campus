@@ -191,7 +191,7 @@
       el('div', { 'class': 'label', text: label }),
       el('div', { 'class': 'stat-value', text: value }),
       (exact !== null && exact !== undefined && Math.abs(exact) >= 1e6)
-        ? el('div', { 'class': 'stat-exact', text: money(exact) + ' exactly' }) : null,
+        ? el('div', { 'class': 'stat-exact', text: '$' + exact.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' exactly' }) : null,
       el('div', { 'class': 'stat-foot' }, [
         kind ? el('button', { type: 'button', 'class': 'linklike', text: foot, onclick: function () {
           state.type = kind; $('f-type').value = kind; state.page = 0; update();

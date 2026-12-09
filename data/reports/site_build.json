@@ -20,14 +20,14 @@
   "income_n": 29
  },
  "data_file_bytes": {
-  "entity_countries.json": 168202,
+  "connections.json": 33371,
   "summary.json": 3259,
   "records-csv.zip": 5115946,
-  "connections.json": 33371,
   "index.json": 17305,
+  "entity_countries.json": 168202,
   "country/ (largest)": "united-kingdom.json 4,378,650",
   "country/ (files)": 293
  },
- "site_url_set": false,
+ "site_url_set": true,
  "contact_email_set": true
 }
