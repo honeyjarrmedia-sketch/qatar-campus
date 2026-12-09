@@ -129190,5 +129190,455 @@
   "ok": true,
   "error": "",
   "checked_at": "2026-11-16T18:46:45Z"
+ },
+ "https://efile.fara.gov/docs/5928-Supplemental-Statement-20201130-23.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:05Z"
+ },
+ "https://efile.fara.gov/docs/6227-Exhibit-AB-20261116-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:05Z"
+ },
+ "https://efile.fara.gov/docs/6438-Supplemental-Statement-20210131-8.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:06Z"
+ },
+ "https://efile.fara.gov/docs/6540-Supplemental-Statement-20201123-5.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:06Z"
+ },
+ "https://efile.fara.gov/docs/6540-Supplemental-Statement-20210528-6.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:07Z"
+ },
+ "https://efile.fara.gov/docs/6540-Supplemental-Statement-20211130-7.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:08Z"
+ },
+ "https://efile.fara.gov/docs/6540-Supplemental-Statement-20230530-11.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:08Z"
+ },
+ "https://efile.fara.gov/docs/6540-Supplemental-Statement-20240610-13.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:09Z"
+ },
+ "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:09Z"
+ },
+ "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:10Z"
+ },
+ "https://efile.fara.gov/docs/6560-Supplemental-Statement-20201223-6.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:10Z"
+ },
+ "https://efile.fara.gov/docs/6560-Supplemental-Statement-20210628-7.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:11Z"
+ },
+ "https://efile.fara.gov/docs/6560-Supplemental-Statement-20220308-9.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:11Z"
+ },
+ "https://efile.fara.gov/docs/6561-Supplemental-Statement-20210729-6.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:12Z"
+ },
+ "https://efile.fara.gov/docs/6561-Supplemental-Statement-20220128-7.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:12Z"
+ },
+ "https://efile.fara.gov/docs/6635-Supplemental-Statement-20210929-5.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:13Z"
+ },
+ "https://efile.fara.gov/docs/6635-Supplemental-Statement-20240405-10.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:14Z"
+ },
+ "https://efile.fara.gov/docs/6635-Supplemental-Statement-20250330-13.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:14Z"
+ },
+ "https://efile.fara.gov/docs/6723-Supplemental-Statement-20260409-14.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:15Z"
+ },
+ "https://efile.fara.gov/docs/6751-Supplemental-Statement-20210626-3.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:15Z"
+ },
+ "https://efile.fara.gov/docs/6751-Supplemental-Statement-20221228-6.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:16Z"
+ },
+ "https://efile.fara.gov/docs/6771-Supplemental-Statement-0-0.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:17Z"
+ },
+ "https://efile.fara.gov/docs/6771-Supplemental-Statement-20220121-4.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:17Z"
+ },
+ "https://efile.fara.gov/docs/6771-Supplemental-Statement-20220731-5.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:18Z"
+ },
+ "https://efile.fara.gov/docs/6771-Supplemental-Statement-20230121-6.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:18Z"
+ },
+ "https://efile.fara.gov/docs/6771-Supplemental-Statement-20230730-7.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:19Z"
+ },
+ "https://efile.fara.gov/docs/6771-Supplemental-Statement-20240123-8.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:19Z"
+ },
+ "https://efile.fara.gov/docs/6771-Supplemental-Statement-20240724-9.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:20Z"
+ },
+ "https://efile.fara.gov/docs/6771-Supplemental-Statement-20250116-10.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:20Z"
+ },
+ "https://efile.fara.gov/docs/6771-Supplemental-Statement-20250727-11.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:21Z"
+ },
+ "https://efile.fara.gov/docs/6771-Supplemental-Statement-20260126-12.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:22Z"
+ },
+ "https://efile.fara.gov/docs/6804-Supplemental-Statement-20231006-7.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:22Z"
+ },
+ "https://efile.fara.gov/docs/6814-Supplemental-Statement-20201009-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:23Z"
+ },
+ "https://efile.fara.gov/docs/6814-Supplemental-Statement-20211020-3.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:24Z"
+ },
+ "https://efile.fara.gov/docs/6814-Supplemental-Statement-20221116-5.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:24Z"
+ },
+ "https://efile.fara.gov/docs/6814-Supplemental-Statement-20230502-6.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:25Z"
+ },
+ "https://efile.fara.gov/docs/6814-Supplemental-Statement-20231121-7.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:25Z"
+ },
+ "https://efile.fara.gov/docs/6857-Supplemental-Statement-20240930-8.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:26Z"
+ },
+ "https://efile.fara.gov/docs/6857-Supplemental-Statement-20260929-13.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:27Z"
+ },
+ "https://efile.fara.gov/docs/6924-Supplemental-Statement-20210930-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:27Z"
+ },
+ "https://efile.fara.gov/docs/6924-Supplemental-Statement-20220330-4.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:28Z"
+ },
+ "https://efile.fara.gov/docs/6929-Supplemental-Statement-20210913-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:29Z"
+ },
+ "https://efile.fara.gov/docs/6929-Supplemental-Statement-20220310-2.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:29Z"
+ },
+ "https://efile.fara.gov/docs/6929-Supplemental-Statement-20220915-3.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:30Z"
+ },
+ "https://efile.fara.gov/docs/6936-Supplemental-Statement-20210616-2.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:30Z"
+ },
+ "https://efile.fara.gov/docs/6944-Supplemental-Statement-20250528-9.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:31Z"
+ },
+ "https://efile.fara.gov/docs/7061-Supplemental-Statement-20220729-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:31Z"
+ },
+ "https://efile.fara.gov/docs/7061-Supplemental-Statement-20220916-2.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:32Z"
+ },
+ "https://efile.fara.gov/docs/7159-Supplemental-Statement-20230928-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:33Z"
+ },
+ "https://efile.fara.gov/docs/7271-Supplemental-Statement-20240629-3.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:33Z"
+ },
+ "https://efile.fara.gov/docs/7304-Supplemental-Statement-20240329-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:34Z"
+ },
+ "https://efile.fara.gov/docs/7523-Supplemental-Statement-0-0.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:34Z"
+ },
+ "https://efile.fara.gov/docs/7523-Supplemental-Statement-20260413-2.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:35Z"
+ },
+ "https://efile.fara.gov/docs/7796-Exhibit-AB-20261113-2.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:35Z"
+ },
+ "https://efile.fara.gov/docs/3492-Exhibit-AB-20261116-2.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:36Z"
+ },
+ "https://efile.fara.gov/docs/4777-Exhibit-AB-20261023-2.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:36Z"
+ },
+ "https://efile.fara.gov/docs/4777-Exhibit-AB-20261023-3.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:37Z"
+ },
+ "https://efile.fara.gov/docs/5006-Exhibit-D-20261130-3.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:38Z"
+ },
+ "https://efile.fara.gov/docs/5483-Exhibit-AB-20261202-3.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:38Z"
+ },
+ "https://efile.fara.gov/docs/6162-Exhibit-AB-20261125-3.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:39Z"
+ },
+ "https://efile.fara.gov/docs/6213-Exhibit-AB-20261207-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:39Z"
+ },
+ "https://efile.fara.gov/docs/6582-Exhibit-AB-20261116-4.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:40Z"
+ },
+ "https://efile.fara.gov/docs/6698-Exhibit-AB-20261125-2.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:40Z"
+ },
+ "https://efile.fara.gov/docs/7070-Exhibit-AB-20261113-4.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:41Z"
+ },
+ "https://efile.fara.gov/docs/7107-Exhibit-AB-20261208-7.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:42Z"
+ },
+ "https://efile.fara.gov/docs/7404-Exhibit-AB-20261119-3.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:42Z"
+ },
+ "https://efile.fara.gov/docs/7404-Exhibit-AB-20261119-4.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:43Z"
+ },
+ "https://efile.fara.gov/docs/7565-Exhibit-AB-20261130-2.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:43Z"
+ },
+ "https://efile.fara.gov/docs/7707-Exhibit-AB-20261030-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:44Z"
+ },
+ "https://efile.fara.gov/docs/7799-Exhibit-AB-20261120-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:45Z"
+ },
+ "https://efile.fara.gov/docs/7801-Exhibit-AB-20261120-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:45Z"
+ },
+ "https://efile.fara.gov/docs/7802-Exhibit-AB-20261120-2.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:46Z"
+ },
+ "https://efile.fara.gov/docs/7805-Exhibit-AB--1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:46Z"
+ },
+ "https://efile.fara.gov/docs/7808-Exhibit-AB-20261124-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:47Z"
+ },
+ "https://efile.fara.gov/docs/7810-Exhibit-AB-20261207-1.pdf": {
+  "status": 206,
+  "ok": true,
+  "error": "",
+  "checked_at": "2026-12-09T17:38:47Z"
  }
 }
