@@ -25,6 +25,16 @@
   ]
  },
  {
+  "registration_number": "6919",
+  "url": "https://efile.fara.gov/docs/6919-Supplemental-Statement-20250829-9.pdf",
+  "principal_as_printed": "Tapei Economic &",
+  "amount_usd": 48000.0,
+  "principals_on_file": [
+   "Embassy of the State of Qatar",
+   "Taipei Economic & Cultural Representative Office in the United States"
+  ]
+ },
+ {
   "registration_number": "4990",
   "url": "https://efile.fara.gov/docs/4990-Supplemental-Statement-20240924-41.pdf",
   "principal_as_printed": "Government of the",
@@ -126,6 +136,15 @@
   ]
  },
  {
+  "registration_number": "6961",
+  "url": "https://efile.fara.gov/docs/6961-Supplemental-Statement-20220106-1.pdf",
+  "principal_as_printed": "Mr. Essa Abdulla",
+  "amount_usd": 311975.0,
+  "principals_on_file": [
+   "Essa Abdulla Al-Malki"
+  ]
+ },
+ {
   "registration_number": "3301",
   "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20211228-48.pdf",
   "principal_as_printed": "14(a):",
@@ -155,6 +174,38 @@
    "AgustaWestland S.P.A.",
    "Airbus Industrie of North America, Inc.",
    "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20211228-48.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 300000.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "5928",
+  "url": "https://efile.fara.gov/docs/5928-Supplemental-Statement-20211130-25.pdf",
+  "principal_as_printed": "Crown",
+  "amount_usd": 517812.5,
+  "principals_on_file": [
+   "Alberta Energy",
+   "Commission for Social Safety, Solidarity, and Poverty Reduction",
+   "Deputy Prime Minister and Minister of Interior of Cambodia",
+   "Embassy of the Republic of Korea",
+   "Government of Yukon",
+   "Government of the People's Republic of Bangladesh",
+   "Government of the Republic of Malawi",
+   "Jean Ping, Gabonese Presidential Candidate"
   ]
  },
  {
@@ -240,8 +291,8 @@
  {
   "registration_number": "6549",
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf",
-  "principal_as_printed": "INPROTUR, Instituto National de Promocion luristica of Argentina via interamerican Network",
-  "amount_usd": 7330.0,
+  "principal_as_printed": "German National Tourism Office",
+  "amount_usd": 60362.5,
   "principals_on_file": [
    "Association for the Promotion of the Autonomous Region of Madeira",
    "British Virgin Islands Tourist Board",
@@ -304,7 +355,7 @@
  {
   "registration_number": "6549",
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf",
-  "principal_as_printed": "German National Tourism Office",
+  "principal_as_printed": "la pan National Tourism Organization",
   "amount_usd": 7050.0,
   "principals_on_file": [
    "Association for the Promotion of the Autonomous Region of Madeira",
@@ -320,7 +371,39 @@
  {
   "registration_number": "6549",
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf",
-  "principal_as_printed": "Ihe British Virgin Islands lourist Board",
+  "principal_as_printed": "Associationforthe Promotion ofthe Autonomous Region of Madeira",
+  "amount_usd": 31955.0,
+  "principals_on_file": [
+   "Association for the Promotion of the Autonomous Region of Madeira",
+   "British Virgin Islands Tourist Board",
+   "Business Finland",
+   "China National Tourist Office",
+   "Destination British Columbia",
+   "Discover Dominica Authority",
+   "Embassy of the Republic of Rwanda in Washington, D.C-USA",
+   "German National Tourist Office"
+  ]
+ },
+ {
+  "registration_number": "6549",
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf",
+  "principal_as_printed": "Samoa lourism Authority Sa moa T o urism A ut ho rity",
+  "amount_usd": 4000.0,
+  "principals_on_file": [
+   "Association for the Promotion of the Autonomous Region of Madeira",
+   "British Virgin Islands Tourist Board",
+   "Business Finland",
+   "China National Tourist Office",
+   "Destination British Columbia",
+   "Discover Dominica Authority",
+   "Embassy of the Republic of Rwanda in Washington, D.C-USA",
+   "German National Tourist Office"
+  ]
+ },
+ {
+  "registration_number": "6549",
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf",
+  "principal_as_printed": "Ihe British Virgin Islands lourist Board The Embassy ofthe Republic of Rwanda",
   "amount_usd": 24000.0,
   "principals_on_file": [
    "Association for the Promotion of the Autonomous Region of Madeira",
@@ -370,6 +453,17 @@
   "url": "https://efile.fara.gov/docs/6438-Supplemental-Statement-20210730-9.pdf",
   "principal_as_printed": "Republic of the",
   "amount_usd": 14633.5,
+  "principals_on_file": [
+   "Government of Qatar",
+   "Najib Razak",
+   "Republic of Congo"
+  ]
+ },
+ {
+  "registration_number": "6438",
+  "url": "https://efile.fara.gov/docs/6438-Supplemental-Statement-20210730-9.pdf",
+  "principal_as_printed": "ROC",
+  "amount_usd": 5675.0,
   "principals_on_file": [
    "Government of Qatar",
    "Najib Razak",
@@ -497,7 +591,23 @@
  {
   "registration_number": "3301",
   "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20210623-47.pdf",
-  "principal_as_printed": "4/20/2021 5/20/2021",
+  "principal_as_printed": "4/20/2021",
+  "amount_usd": 5015.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20210623-47.pdf",
+  "principal_as_printed": "5/20/2021",
   "amount_usd": 8565.0,
   "principals_on_file": [
    "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
@@ -529,8 +639,8 @@
  {
   "registration_number": "6549",
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf",
-  "principal_as_printed": "(NPROTUR, Instituto National de Promotion Turistica of Argentina - via interamerican Network",
-  "amount_usd": 10397.05,
+  "principal_as_printed": "Discover Dominica Author ily",
+  "amount_usd": 5200.0,
   "principals_on_file": [
    "Association for the Promotion of the Autonomous Region of Madeira",
    "British Virgin Islands Tourist Board",
@@ -562,7 +672,7 @@
   "registration_number": "6549",
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf",
   "principal_as_printed": "Discover Dominica Author ily",
-  "amount_usd": 1500.0,
+  "amount_usd": 5200.0,
   "principals_on_file": [
    "Association for the Promotion of the Autonomous Region of Madeira",
    "British Virgin Islands Tourist Board",
@@ -593,7 +703,7 @@
  {
   "registration_number": "6549",
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf",
-  "principal_as_printed": "German National Tourism Oltice",
+  "principal_as_printed": "German National Tourism Office",
   "amount_usd": 15.05,
   "principals_on_file": [
    "Association for the Promotion of the Autonomous Region of Madeira",
@@ -609,24 +719,8 @@
  {
   "registration_number": "6549",
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf",
-  "principal_as_printed": "Macao Government lourism Office",
-  "amount_usd": 28170.0,
-  "principals_on_file": [
-   "Association for the Promotion of the Autonomous Region of Madeira",
-   "British Virgin Islands Tourist Board",
-   "Business Finland",
-   "China National Tourist Office",
-   "Destination British Columbia",
-   "Discover Dominica Authority",
-   "Embassy of the Republic of Rwanda in Washington, D.C-USA",
-   "German National Tourist Office"
-  ]
- },
- {
-  "registration_number": "6549",
-  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf",
-  "principal_as_printed": "Qatar Tourism Authority Samoa Tourism Authority",
-  "amount_usd": 8530.0,
+  "principal_as_printed": "Shizuoka Prefecture! Tourism Association",
+  "amount_usd": 10459.0,
   "principals_on_file": [
    "Association for the Promotion of the Autonomous Region of Madeira",
    "British Virgin Islands Tourist Board",
@@ -657,8 +751,8 @@
  {
   "registration_number": "6549",
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf",
-  "principal_as_printed": "The Embassy of the Republic of Rwanda The Papua New Guinea Tourism Promotion",
-  "amount_usd": 295.0,
+  "principal_as_printed": "lurismo de lenerife",
+  "amount_usd": 15866.11,
   "principals_on_file": [
    "Association for the Promotion of the Autonomous Region of Madeira",
    "British Virgin Islands Tourist Board",
@@ -671,19 +765,19 @@
   ]
  },
  {
-  "registration_number": "6549",
-  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf",
-  "principal_as_printed": "lourism Northern territory",
-  "amount_usd": 148.14,
+  "registration_number": "5928",
+  "url": "https://efile.fara.gov/docs/5928-Supplemental-Statement-20210528-24.pdf",
+  "principal_as_printed": "Crown",
+  "amount_usd": 17812.5,
   "principals_on_file": [
-   "Association for the Promotion of the Autonomous Region of Madeira",
-   "British Virgin Islands Tourist Board",
-   "Business Finland",
-   "China National Tourist Office",
-   "Destination British Columbia",
-   "Discover Dominica Authority",
-   "Embassy of the Republic of Rwanda in Washington, D.C-USA",
-   "German National Tourist Office"
+   "Alberta Energy",
+   "Commission for Social Safety, Solidarity, and Poverty Reduction",
+   "Deputy Prime Minister and Minister of Interior of Cambodia",
+   "Embassy of the Republic of Korea",
+   "Government of Yukon",
+   "Government of the People's Republic of Bangladesh",
+   "Government of the Republic of Malawi",
+   "Jean Ping, Gabonese Presidential Candidate"
   ]
  },
  {
@@ -863,6 +957,22 @@
   ]
  },
  {
+  "registration_number": "3731",
+  "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20210430-39.pdf",
+  "principal_as_printed": "1/14/2021",
+  "amount_usd": 30000.0,
+  "principals_on_file": [
+   "Department for International Trade, Government of the United Kingdom",
+   "Government of El Salvador, Treasury Ministry",
+   "Government of Hong Kong",
+   "Government of Israel",
+   "Government of the Cayman Islands",
+   "Hikvision USA, Inc.",
+   "Hong Kong Trade Development Council",
+   "Ivaniuschenko, Yuriy"
+  ]
+ },
+ {
   "registration_number": "4990",
   "url": "https://efile.fara.gov/docs/4990-Supplemental-Statement-20210323-34.pdf",
   "principal_as_printed": "Government of the",
@@ -984,6 +1094,22 @@
   ]
  },
  {
+  "registration_number": "5928",
+  "url": "https://efile.fara.gov/docs/5928-Supplemental-Statement-20201130-23.pdf",
+  "principal_as_printed": "Crown",
+  "amount_usd": 17812.5,
+  "principals_on_file": [
+   "Alberta Energy",
+   "Commission for Social Safety, Solidarity, and Poverty Reduction",
+   "Deputy Prime Minister and Minister of Interior of Cambodia",
+   "Embassy of the Republic of Korea",
+   "Government of Yukon",
+   "Government of the People's Republic of Bangladesh",
+   "Government of the Republic of Malawi",
+   "Jean Ping, Gabonese Presidential Candidate"
+  ]
+ },
+ {
   "registration_number": "4990",
   "url": "https://efile.fara.gov/docs/4990-Supplemental-Statement-20200912-33.pdf",
   "principal_as_printed": "Eirbassy ct Qatar Cote d'Ivorre Cot e d11voire",
@@ -1040,6 +1166,182 @@
   "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20200624-44.pdf",
   "principal_as_printed": "14(a):",
   "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20200624-44.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20200624-44.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20200624-44.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20200624-44.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20200624-44.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20200624-44.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20200624-44.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20191217-43.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 306000.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20191217-43.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 306000.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20191217-43.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 306000.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20191217-43.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 306000.0,
   "principals_on_file": [
    "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
    "ADIG-Investment GmbH",
@@ -1196,26 +1498,74 @@
   ]
  },
  {
-  "registration_number": "5928",
-  "url": "https://efile.fara.gov/docs/5928-Supplemental-Statement-20191126-21.pdf",
-  "principal_as_printed": "Crown",
-  "amount_usd": 17812.5,
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20190613-41.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3315.0,
   "principals_on_file": [
-   "Alberta Energy",
-   "Commission for Social Safety, Solidarity, and Poverty Reduction",
-   "Deputy Prime Minister and Minister of Interior of Cambodia",
-   "Embassy of the Republic of Korea",
-   "Government of Yukon",
-   "Government of the People's Republic of Bangladesh",
-   "Government of the Republic of Malawi",
-   "Jean Ping, Gabonese Presidential Candidate"
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
   ]
  },
  {
   "registration_number": "3301",
   "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20190613-41.pdf",
   "principal_as_printed": "14(a):",
-  "amount_usd": 3315.0,
+  "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20190613-41.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20190613-41.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3060.0,
+  "principals_on_file": [
+   "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
+   "ADIG-Investment GmbH",
+   "Abu Dhabi Future Energy Company (Masdar) (through Gulf Hill & Knowlton WLL)",
+   "Abubakar, Atibu (through Weidenfeld Law Firm)",
+   "Adnan Khashoggi",
+   "AgustaWestland S.P.A.",
+   "Airbus Industrie of North America, Inc.",
+   "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "3301",
+  "url": "https://efile.fara.gov/docs/3301-Supplemental-Statement-20190613-41.pdf",
+  "principal_as_printed": "14(a):",
+  "amount_usd": 3060.0,
   "principals_on_file": [
    "'PETRÓLEOS MEXICANOS (\"PEMEX\"), THROUGH PEMEX DEER PARK DBA DEER PARK",
    "ADIG-Investment GmbH",
@@ -1257,6 +1607,22 @@
    "AgustaWestland S.P.A.",
    "Airbus Industrie of North America, Inc.",
    "Alexanders Laing & Cruickshank"
+  ]
+ },
+ {
+  "registration_number": "6549",
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf",
+  "principal_as_printed": "German National Tourism Office",
+  "amount_usd": 69646.0,
+  "principals_on_file": [
+   "Association for the Promotion of the Autonomous Region of Madeira",
+   "British Virgin Islands Tourist Board",
+   "Business Finland",
+   "China National Tourist Office",
+   "Destination British Columbia",
+   "Discover Dominica Authority",
+   "Embassy of the Republic of Rwanda in Washington, D.C-USA",
+   "German National Tourist Office"
   ]
  },
  {
@@ -1487,6 +1853,22 @@
   "registration_number": "6549",
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf",
   "principal_as_printed": "Kyoto Convention Board",
+  "amount_usd": 11214.67,
+  "principals_on_file": [
+   "Association for the Promotion of the Autonomous Region of Madeira",
+   "British Virgin Islands Tourist Board",
+   "Business Finland",
+   "China National Tourist Office",
+   "Destination British Columbia",
+   "Discover Dominica Authority",
+   "Embassy of the Republic of Rwanda in Washington, D.C-USA",
+   "German National Tourist Office"
+  ]
+ },
+ {
+  "registration_number": "6549",
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf",
+  "principal_as_printed": "Kyoto Convention Board",
   "amount_usd": 14334.68,
   "principals_on_file": [
    "Association for the Promotion of the Autonomous Region of Madeira",
@@ -1532,9 +1914,73 @@
   ]
  },
  {
+  "registration_number": "5928",
+  "url": "https://efile.fara.gov/docs/5928-Supplemental-Statement-20181130-19.pdf",
+  "principal_as_printed": "Province",
+  "amount_usd": 40000.0,
+  "principals_on_file": [
+   "Alberta Energy",
+   "Commission for Social Safety, Solidarity, and Poverty Reduction",
+   "Deputy Prime Minister and Minister of Interior of Cambodia",
+   "Embassy of the Republic of Korea",
+   "Government of Yukon",
+   "Government of the People's Republic of Bangladesh",
+   "Government of the Republic of Malawi",
+   "Jean Ping, Gabonese Presidential Candidate"
+  ]
+ },
+ {
+  "registration_number": "5928",
+  "url": "https://efile.fara.gov/docs/5928-Supplemental-Statement-20181130-19.pdf",
+  "principal_as_printed": "Province",
+  "amount_usd": 40000.0,
+  "principals_on_file": [
+   "Alberta Energy",
+   "Commission for Social Safety, Solidarity, and Poverty Reduction",
+   "Deputy Prime Minister and Minister of Interior of Cambodia",
+   "Embassy of the Republic of Korea",
+   "Government of Yukon",
+   "Government of the People's Republic of Bangladesh",
+   "Government of the Republic of Malawi",
+   "Jean Ping, Gabonese Presidential Candidate"
+  ]
+ },
+ {
   "registration_number": "3731",
   "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20170426-28.pdf",
-  "principal_as_printed": "11/14/2016 11/16/2016 12/14/2016 12/23/2016",
+  "principal_as_printed": "11/14/2016",
+  "amount_usd": 2500.0,
+  "principals_on_file": [
+   "Department for International Trade, Government of the United Kingdom",
+   "Government of El Salvador, Treasury Ministry",
+   "Government of Hong Kong",
+   "Government of Israel",
+   "Government of the Cayman Islands",
+   "Hikvision USA, Inc.",
+   "Hong Kong Trade Development Council",
+   "Ivaniuschenko, Yuriy"
+  ]
+ },
+ {
+  "registration_number": "3731",
+  "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20170426-28.pdf",
+  "principal_as_printed": "11/16/2016 12/14/2016",
+  "amount_usd": 55000.0,
+  "principals_on_file": [
+   "Department for International Trade, Government of the United Kingdom",
+   "Government of El Salvador, Treasury Ministry",
+   "Government of Hong Kong",
+   "Government of Israel",
+   "Government of the Cayman Islands",
+   "Hikvision USA, Inc.",
+   "Hong Kong Trade Development Council",
+   "Ivaniuschenko, Yuriy"
+  ]
+ },
+ {
+  "registration_number": "3731",
+  "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20170426-28.pdf",
+  "principal_as_printed": "12/23/2016",
   "amount_usd": 57200.0,
   "principals_on_file": [
    "Department for International Trade, Government of the United Kingdom",
@@ -1582,7 +2028,23 @@
  {
   "registration_number": "3731",
   "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20170426-28.pdf",
-  "principal_as_printed": "01712/2017 03/03/2017 03/23/2017",
+  "principal_as_printed": "01712/2017 03/03/2017",
+  "amount_usd": 2131.29,
+  "principals_on_file": [
+   "Department for International Trade, Government of the United Kingdom",
+   "Government of El Salvador, Treasury Ministry",
+   "Government of Hong Kong",
+   "Government of Israel",
+   "Government of the Cayman Islands",
+   "Hikvision USA, Inc.",
+   "Hong Kong Trade Development Council",
+   "Ivaniuschenko, Yuriy"
+  ]
+ },
+ {
+  "registration_number": "3731",
+  "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20170426-28.pdf",
+  "principal_as_printed": "03/23/2017",
   "amount_usd": 28000.0,
   "principals_on_file": [
    "Department for International Trade, Government of the United Kingdom",
@@ -1630,7 +2092,23 @@
  {
   "registration_number": "3731",
   "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20170425-27.pdf",
-  "principal_as_printed": "12/23/2016 12/29/2016",
+  "principal_as_printed": "12/23/2016",
+  "amount_usd": 57200.0,
+  "principals_on_file": [
+   "Department for International Trade, Government of the United Kingdom",
+   "Government of El Salvador, Treasury Ministry",
+   "Government of Hong Kong",
+   "Government of Israel",
+   "Government of the Cayman Islands",
+   "Hikvision USA, Inc.",
+   "Hong Kong Trade Development Council",
+   "Ivaniuschenko, Yuriy"
+  ]
+ },
+ {
+  "registration_number": "3731",
+  "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20170425-27.pdf",
+  "principal_as_printed": "12/29/2016",
   "amount_usd": 6250.85,
   "principals_on_file": [
    "Department for International Trade, Government of the United Kingdom",
@@ -1678,7 +2156,23 @@
  {
   "registration_number": "3731",
   "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20170425-27.pdf",
-  "principal_as_printed": "03/03/2017 03/23/2017",
+  "principal_as_printed": "03/03/2017",
+  "amount_usd": 2131.29,
+  "principals_on_file": [
+   "Department for International Trade, Government of the United Kingdom",
+   "Government of El Salvador, Treasury Ministry",
+   "Government of Hong Kong",
+   "Government of Israel",
+   "Government of the Cayman Islands",
+   "Hikvision USA, Inc.",
+   "Hong Kong Trade Development Council",
+   "Ivaniuschenko, Yuriy"
+  ]
+ },
+ {
+  "registration_number": "3731",
+  "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20170425-27.pdf",
+  "principal_as_printed": "03/23/2017",
   "amount_usd": 2800000.0,
   "principals_on_file": [
    "Department for International Trade, Government of the United Kingdom",
@@ -1710,8 +2204,40 @@
  {
   "registration_number": "3731",
   "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20161018-26.pdf",
-  "principal_as_printed": "04/21/2016 05/11/2016",
+  "principal_as_printed": "04/21/2016",
+  "amount_usd": 24000.0,
+  "principals_on_file": [
+   "Department for International Trade, Government of the United Kingdom",
+   "Government of El Salvador, Treasury Ministry",
+   "Government of Hong Kong",
+   "Government of Israel",
+   "Government of the Cayman Islands",
+   "Hikvision USA, Inc.",
+   "Hong Kong Trade Development Council",
+   "Ivaniuschenko, Yuriy"
+  ]
+ },
+ {
+  "registration_number": "3731",
+  "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20161018-26.pdf",
+  "principal_as_printed": "05/11/2016",
   "amount_usd": 3000.0,
+  "principals_on_file": [
+   "Department for International Trade, Government of the United Kingdom",
+   "Government of El Salvador, Treasury Ministry",
+   "Government of Hong Kong",
+   "Government of Israel",
+   "Government of the Cayman Islands",
+   "Hikvision USA, Inc.",
+   "Hong Kong Trade Development Council",
+   "Ivaniuschenko, Yuriy"
+  ]
+ },
+ {
+  "registration_number": "3731",
+  "url": "https://efile.fara.gov/docs/3731-Supplemental-Statement-20161018-26.pdf",
+  "principal_as_printed": "09/27/2016",
+  "amount_usd": 62645.0,
   "principals_on_file": [
    "Department for International Trade, Government of the United Kingdom",
    "Government of El Salvador, Treasury Ministry",

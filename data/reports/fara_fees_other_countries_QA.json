@@ -14,6 +14,13 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20191126-4.pdf"
  },
  {
+  "country": "Dominican Republic",
+  "registration_number": "6549",
+  "principal": "Discover Dominica Authority",
+  "amount_usd": 57315644.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20191126-4.pdf"
+ },
+ {
   "country": "British Virgin Islands",
   "registration_number": "6549",
   "principal": "British Virgin Islands Tourist Board",
@@ -89,6 +96,13 @@
   "principal": "British Virgin Islands Tourist Board",
   "amount_usd": 5775000.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
+ },
+ {
+  "country": "Macau",
+  "registration_number": "6549",
+  "principal": "Macao Government Tourism Office",
+  "amount_usd": 5358229.11,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20191126-4.pdf"
  },
  {
   "country": "Japan",
@@ -168,6 +182,13 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20191126-4.pdf"
  },
  {
+  "country": "Jamaica",
+  "registration_number": "6212",
+  "principal": "Jamaica Tourist Board",
+  "amount_usd": 583357.8,
+  "url": "https://efile.fara.gov/docs/6212-Supplemental-Statement-20201029-15.pdf"
+ },
+ {
   "country": "Korea, South",
   "registration_number": "5928",
   "principal": "Embassy of the Republic of Korea",
@@ -203,11 +224,25 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 333336.39,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
   "country": "Cote D'ivoire (ivory Coast)",
   "registration_number": "4990",
   "principal": "Government of the Republic of Cote d'Ivoire",
   "amount_usd": 276155.0,
   "url": "https://efile.fara.gov/docs/4990-Supplemental-Statement-20210922-35.pdf"
+ },
+ {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 256728.27,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
  },
  {
   "country": "Morocco",
@@ -252,6 +287,13 @@
   "url": "https://efile.fara.gov/docs/5875-Supplemental-Statement-20220812-36.pdf"
  },
  {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 191728.38,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
   "country": "Australia",
   "registration_number": "6549",
   "principal": "Tourism Northern Territory",
@@ -264,6 +306,20 @@
   "principal": "Republic of Congo",
   "amount_usd": 150000.0,
   "url": "https://efile.fara.gov/docs/6438-Supplemental-Statement-20220730-11.pdf"
+ },
+ {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 146695.21,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 136461.27,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
  },
  {
   "country": "United Arab Emirates",
@@ -301,6 +357,41 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 114961.27,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 107961.27,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 107961.27,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 107961.27,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 107961.27,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
   "country": "British Virgin Islands",
   "registration_number": "6549",
   "principal": "British Virgin Islands Tourist Board",
@@ -315,9 +406,9 @@
   "url": "https://efile.fara.gov/docs/6447-Supplemental-Statement-20210301-9.pdf"
  },
  {
-  "country": "Jamaica",
+  "country": "United Kingdom",
   "registration_number": "6212",
-  "principal": "Jamaica Tourist Board",
+  "principal": "The Department for International Trade",
   "amount_usd": 104475.0,
   "url": "https://efile.fara.gov/docs/6212-Supplemental-Statement-20201029-15.pdf"
  },
@@ -362,6 +453,13 @@
   "principal": "Macao Government Tourism Office",
   "amount_usd": 91423.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
+ },
+ {
+  "country": "France",
+  "registration_number": "6064",
+  "principal": "Agence Francaise de Developpement",
+  "amount_usd": 84000.0,
+  "url": "https://efile.fara.gov/docs/6064-Supplemental-Statement-20241011-25.pdf"
  },
  {
   "country": "British Virgin Islands",
@@ -427,18 +525,18 @@
   "url": "https://efile.fara.gov/docs/5928-Supplemental-Statement-20201130-23.pdf"
  },
  {
+  "country": "Korea, South",
+  "registration_number": "5928",
+  "principal": "Embassy of the Republic of Korea",
+  "amount_usd": 75000.0,
+  "url": "https://efile.fara.gov/docs/5928-Supplemental-Statement-20201130-23.pdf"
+ },
+ {
   "country": "Kenya",
   "registration_number": "6549",
   "principal": "Kenya Tourism Board",
   "amount_usd": 74584.65,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
- },
- {
-  "country": "Dominican Republic",
-  "registration_number": "6549",
-  "principal": "Discover Dominica Authority",
-  "amount_usd": 69646.0,
-  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
  },
  {
   "country": "British Virgin Islands",
@@ -476,6 +574,13 @@
   "url": "https://efile.fara.gov/docs/6922-Supplemental-Statement-20220331-2.pdf"
  },
  {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 57726.33,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
   "country": "British Virgin Islands",
   "registration_number": "6549",
   "principal": "British Virgin Islands Tourist Board",
@@ -488,6 +593,27 @@
   "principal": "British Virgin Islands Tourist Board",
   "amount_usd": 55300.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
+ },
+ {
+  "country": "United Arab Emirates",
+  "registration_number": "6227",
+  "principal": "Government of Ras Al Khaimah",
+  "amount_usd": 52058.5,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
+  "country": "United Arab Emirates",
+  "registration_number": "6227",
+  "principal": "Government of Ras Al Khaimah",
+  "amount_usd": 52000.0,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
+  "country": "British Virgin Islands",
+  "registration_number": "6549",
+  "principal": "British Virgin Islands Tourist Board",
+  "amount_usd": 52000.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
   "country": "Congo, Republic of the",
@@ -546,11 +672,32 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
+  "country": "Canada",
+  "registration_number": "6212",
+  "principal": "Travel Alberta",
+  "amount_usd": 44000.0,
+  "url": "https://efile.fara.gov/docs/6212-Supplemental-Statement-20201029-15.pdf"
+ },
+ {
   "country": "British Virgin Islands",
   "registration_number": "6549",
   "principal": "British Virgin Islands Tourist Board",
   "amount_usd": 42412.51,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
+ },
+ {
+  "country": "China",
+  "registration_number": "6227",
+  "principal": "Hikvision USA Inc. as an agent of Hikvision",
+  "amount_usd": 42000.0,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
+  "country": "United Arab Emirates",
+  "registration_number": "6227",
+  "principal": "Government of Ras Al Khaimah",
+  "amount_usd": 42000.0,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
  },
  {
   "country": "British Virgin Islands",
@@ -574,6 +721,20 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
+  "country": "Macau",
+  "registration_number": "6549",
+  "principal": "Macao Government Tourism Office",
+  "amount_usd": 39470.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
+ },
+ {
+  "country": "Spain",
+  "registration_number": "6549",
+  "principal": "Turismo de Tenerife",
+  "amount_usd": 39464.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
+ },
+ {
   "country": "British Virgin Islands",
   "registration_number": "6549",
   "principal": "British Virgin Islands Tourist Board",
@@ -595,11 +756,32 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
  },
  {
+  "country": "Taiwan",
+  "registration_number": "6549",
+  "principal": "Taiwan Tourism Bureau",
+  "amount_usd": 32000.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
+ },
+ {
   "country": "Nicaragua",
   "registration_number": "6549",
   "principal": "INTUR (Instituto Nicaraguense de Turismo)",
   "amount_usd": 30469.99,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
+ },
+ {
+  "country": "British Virgin Islands",
+  "registration_number": "6549",
+  "principal": "British Virgin Islands Tourist Board",
+  "amount_usd": 30300.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
+ },
+ {
+  "country": "Macau",
+  "registration_number": "6549",
+  "principal": "Macao Government Tourism Office",
+  "amount_usd": 28170.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
   "country": "Macau",
@@ -614,6 +796,13 @@
   "principal": "Republic of Congo",
   "amount_usd": 27965.48,
   "url": "https://efile.fara.gov/docs/6438-Supplemental-Statement-20210131-8.pdf"
+ },
+ {
+  "country": "Kenya",
+  "registration_number": "6549",
+  "principal": "Kenya Tourism Board",
+  "amount_usd": 27343.9,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
   "country": "British Virgin Islands",
@@ -644,9 +833,30 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
  },
  {
-  "country": "India",
+  "country": "Macau",
   "registration_number": "6549",
-  "principal": "Kerala Tourism Board, represented by Start Communications",
+  "principal": "Macao Government Tourism Office",
+  "amount_usd": 25570.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
+ },
+ {
+  "country": "Macau",
+  "registration_number": "6549",
+  "principal": "Macao Government Tourism Office",
+  "amount_usd": 25570.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
+ },
+ {
+  "country": "Macau",
+  "registration_number": "6549",
+  "principal": "Macao Government Tourism Office",
+  "amount_usd": 25570.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
+ },
+ {
+  "country": "Macau",
+  "registration_number": "6549",
+  "principal": "Macao Government Tourism Office",
   "amount_usd": 24970.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
  },
@@ -656,6 +866,20 @@
   "principal": "Macao Government Tourism Office",
   "amount_usd": 24970.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
+ },
+ {
+  "country": "Macau",
+  "registration_number": "6549",
+  "principal": "Macao Government Tourism Office",
+  "amount_usd": 24970.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
+ },
+ {
+  "country": "Macau",
+  "registration_number": "6549",
+  "principal": "Macao Government Tourism Office",
+  "amount_usd": 24970.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
   "country": "Macau",
@@ -684,6 +908,13 @@
   "principal": "Discover Dominica Authority",
   "amount_usd": 21319.46,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
+ },
+ {
+  "country": "India",
+  "registration_number": "6922",
+  "principal": "Republic of India",
+  "amount_usd": 20000.0,
+  "url": "https://efile.fara.gov/docs/6922-Supplemental-Statement-20220331-2.pdf"
  },
  {
   "country": "India",
@@ -728,11 +959,32 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
  },
  {
+  "country": "Macau",
+  "registration_number": "6549",
+  "principal": "Macao Government Tourism Office",
+  "amount_usd": 19150.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
+ },
+ {
   "country": "Australia",
   "registration_number": "6549",
   "principal": "Melbourne Convention & Visitors Bureau",
   "amount_usd": 18750.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20191126-4.pdf"
+ },
+ {
+  "country": "Australia",
+  "registration_number": "6549",
+  "principal": "Melbourne Convention & Visitors Bureau",
+  "amount_usd": 18750.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
+ },
+ {
+  "country": "Australia",
+  "registration_number": "6549",
+  "principal": "Melbourne Convention & Visitors Bureau",
+  "amount_usd": 18750.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
  },
  {
   "country": "Australia",
@@ -756,9 +1008,9 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
  },
  {
-  "country": "Spain",
+  "country": "British Virgin Islands",
   "registration_number": "6549",
-  "principal": "Turismo de Tenerife",
+  "principal": "British Virgin Islands Tourist Board",
   "amount_usd": 18460.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
@@ -791,9 +1043,9 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
-  "country": "British Virgin Islands",
+  "country": "Rwanda",
   "registration_number": "6549",
-  "principal": "British Virgin Islands Tourist Board",
+  "principal": "Embassy of the Republic of Rwanda in Washington, D.C-USA",
   "amount_usd": 16035.46,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
@@ -819,9 +1071,9 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
  },
  {
-  "country": "Germany",
+  "country": "Nicaragua",
   "registration_number": "6549",
-  "principal": "German National Tourist Office",
+  "principal": "INTUR (Instituto Nicaraguense de Turismo)",
   "amount_usd": 15259.57,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
@@ -831,6 +1083,13 @@
   "principal": "INTUR (Instituto Nicaraguense de Turismo)",
   "amount_usd": 15004.57,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
+ },
+ {
+  "country": "British Virgin Islands",
+  "registration_number": "6549",
+  "principal": "British Virgin Islands Tourist Board",
+  "amount_usd": 15000.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
   "country": "British Virgin Islands",
@@ -903,25 +1162,11 @@
   "url": "https://efile.fara.gov/docs/6212-Supplemental-Statement-20211029-17.pdf"
  },
  {
-  "country": "Kenya",
-  "registration_number": "6549",
-  "principal": "Kenya Tourism Board",
-  "amount_usd": 11214.67,
-  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
- },
- {
   "country": "Dominican Republic",
   "registration_number": "6549",
   "principal": "Discover Dominica Authority",
   "amount_usd": 10534.16,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
- },
- {
-  "country": "Samoa",
-  "registration_number": "6549",
-  "principal": "Samoa Tourism Authority",
-  "amount_usd": 10459.0,
-  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
   "country": "Dominican Republic",
@@ -938,6 +1183,13 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
+  "country": "Dominican Republic",
+  "registration_number": "6549",
+  "principal": "Discover Dominica Authority",
+  "amount_usd": 10397.05,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
+ },
+ {
   "country": "Macau",
   "registration_number": "6549",
   "principal": "Macao Government Tourism Office",
@@ -950,6 +1202,13 @@
   "principal": "Association for the Promotion of the Autonomous Region of Madeira",
   "amount_usd": 8718.24,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
+ },
+ {
+  "country": "Samoa",
+  "registration_number": "6549",
+  "principal": "Samoa Tourism Authority",
+  "amount_usd": 8530.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
   "country": "Vietnam",
@@ -966,10 +1225,31 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
+  "country": "Congo, Republic of the",
+  "registration_number": "6438",
+  "principal": "Republic of Congo",
+  "amount_usd": 7625.0,
+  "url": "https://efile.fara.gov/docs/6438-Supplemental-Statement-20210730-9.pdf"
+ },
+ {
+  "country": "Finland",
+  "registration_number": "6549",
+  "principal": "Business Finland",
+  "amount_usd": 7330.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
+ },
+ {
   "country": "India",
   "registration_number": "6549",
   "principal": "Kerala Tourism Board, represented by Start Communications",
   "amount_usd": 7200.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
+ },
+ {
+  "country": "India",
+  "registration_number": "6549",
+  "principal": "Kerala Tourism Board, represented by Start Communications",
+  "amount_usd": 7175.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
  },
  {
@@ -994,6 +1274,13 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
  },
  {
+  "country": "Japan",
+  "registration_number": "6549",
+  "principal": "Shizuoka Prefectural Tourism Association",
+  "amount_usd": 6660.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
+ },
+ {
   "country": "Dominican Republic",
   "registration_number": "6549",
   "principal": "Discover Dominica Authority",
@@ -1015,11 +1302,11 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
-  "country": "Congo, Republic of the",
-  "registration_number": "6438",
-  "principal": "Republic of Congo",
-  "amount_usd": 5675.0,
-  "url": "https://efile.fara.gov/docs/6438-Supplemental-Statement-20210730-9.pdf"
+  "country": "Australia",
+  "registration_number": "6549",
+  "principal": "Tourism Northern Territory",
+  "amount_usd": 5696.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
   "country": "Papua New Guinea",
@@ -1027,20 +1314,6 @@
   "principal": "Papua New Guinea Tourism Promotion Authority",
   "amount_usd": 5475.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20190522-3.pdf"
- },
- {
-  "country": "Dominican Republic",
-  "registration_number": "6549",
-  "principal": "Discover Dominica Authority",
-  "amount_usd": 5200.0,
-  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
- },
- {
-  "country": "Dominican Republic",
-  "registration_number": "6549",
-  "principal": "Discover Dominica Authority",
-  "amount_usd": 5200.0,
-  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
   "country": "Germany",
@@ -1071,6 +1344,13 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
+  "country": "Samoa",
+  "registration_number": "6549",
+  "principal": "Samoa Tourism Authority",
+  "amount_usd": 4528.67,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
+ },
+ {
   "country": "Macau",
   "registration_number": "6549",
   "principal": "Macao Government Tourism Office",
@@ -1085,9 +1365,9 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
  },
  {
-  "country": "Japan",
+  "country": "India",
   "registration_number": "6549",
-  "principal": "Shizuoka Prefectural Tourism Association",
+  "principal": "Stark Communications on behalf of Karnataka Tourism",
   "amount_usd": 2400.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
@@ -1120,9 +1400,9 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
-  "country": "British Virgin Islands",
+  "country": "Rwanda",
   "registration_number": "6549",
-  "principal": "British Virgin Islands Tourist Board",
+  "principal": "Embassy of the Republic of Rwanda in Washington, D.C-USA",
   "amount_usd": 1964.54,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
@@ -1146,6 +1426,13 @@
   "principal": "Discover Dominica Authority",
   "amount_usd": 1500.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20211129-9.pdf"
+ },
+ {
+  "country": "Dominican Republic",
+  "registration_number": "6549",
+  "principal": "Discover Dominica Authority",
+  "amount_usd": 1500.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
   "country": "Australia",
@@ -1174,13 +1461,6 @@
   "principal": "German National Tourist Office",
   "amount_usd": 962.47,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
- },
- {
-  "country": "Macau",
-  "registration_number": "6549",
-  "principal": "Macao Government Tourism Office",
-  "amount_usd": 895.0,
-  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
   "country": "Germany",
@@ -1232,6 +1512,13 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
+  "country": "Papua New Guinea",
+  "registration_number": "6549",
+  "principal": "Papua New Guinea Tourism Promotion Authority",
+  "amount_usd": 295.0,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
+ },
+ {
   "country": "Dominican Republic",
   "registration_number": "6549",
   "principal": "Discover Dominica Authority",
@@ -1244,6 +1531,20 @@
   "principal": "German National Tourist Office",
   "amount_usd": 180.91,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
+ },
+ {
+  "country": "Germany",
+  "registration_number": "6549",
+  "principal": "German National Tourist Office",
+  "amount_usd": 161.22,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
+ },
+ {
+  "country": "Australia",
+  "registration_number": "6549",
+  "principal": "Tourism Northern Territory",
+  "amount_usd": 148.14,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20210528-8.pdf"
  },
  {
   "country": "Kenya",
@@ -1295,6 +1596,13 @@
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
  {
+  "country": "United Arab Emirates",
+  "registration_number": "6227",
+  "principal": "Government of Ras Al Khaimah",
+  "amount_usd": 71.0,
+  "url": "https://efile.fara.gov/docs/6227-Supplemental-Statement-20230131-20.pdf"
+ },
+ {
   "country": "Germany",
   "registration_number": "6549",
   "principal": "German National Tourist Office",
@@ -1319,6 +1627,13 @@
   "country": "Germany",
   "registration_number": "6549",
   "principal": "German National Tourist Office",
+  "amount_usd": 38.53,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
+ },
+ {
+  "country": "Germany",
+  "registration_number": "6549",
+  "principal": "German National Tourist Office",
   "amount_usd": 26.0,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  },
@@ -1327,6 +1642,13 @@
   "registration_number": "6549",
   "principal": "German National Tourist Office",
   "amount_usd": 19.25,
+  "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
+ },
+ {
+  "country": "Germany",
+  "registration_number": "6549",
+  "principal": "German National Tourist Office",
+  "amount_usd": 7.4,
   "url": "https://efile.fara.gov/docs/6549-Supplemental-Statement-20181218-1.pdf"
  }
 ]

@@ -1,9 +1,9 @@
 {
  "country_code": "QA",
  "since": "2015-01-01",
- "requested": 814,
- "downloaded": 814,
+ "requested": 845,
+ "downloaded": 845,
  "errors": [],
- "with_text_layer": 809,
+ "with_text_layer": 840,
  "image_only_no_text": 5
 }

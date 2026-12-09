@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:03:23Z",
+ "generated_at": "2026-12-09T22:09:58Z",
  "sources": {
   "fara": {
    "included": true,
@@ -15,11 +15,11 @@
   },
   "fara_fees_QA": {
    "included": true,
-   "records": 127
+   "records": 178
   }
  },
- "records_total": 137565,
- "records_featured": 20209,
+ "records_total": 137616,
+ "records_featured": 20260,
  "featured_records_by_source_and_country": {
   "fara": {
    "Qatar": 133,
@@ -43,15 +43,15 @@
    "Russia": 106
   },
   "farafee": {
-   "Qatar": 127
+   "Qatar": 178
   }
  },
  "records_by_confidence": {
   "verified": 129739,
   "partial": 7699,
-  "derived": 127
+  "derived": 178
  },
- "records_with_amount": 118395,
+ "records_with_amount": 118446,
  "entities": 7921,
  "connections": 287,
  "year_range": [
