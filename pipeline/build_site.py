@@ -406,6 +406,22 @@ def run() -> int:
 
     site_url = (cfg.get("site_url") or "").rstrip("/")
     brand = cfg.get("brand_name", "Qatar Campus")
+
+    # Link-preview picture: the same Qatar headline figures as the cards above.
+    from .share_image import make_card
+    card = [("University gifts and contracts reported", big_money(q["university_total"]))]
+    if q["fees_n"]:
+        card.append(("FARA payments read from statements", big_money(q["fees_total"])))
+    card += [("Lobbying income reported", big_money(q["income"])),
+             ("FARA registrants", f'{q["registrants"]:,}')]
+    host = site_url.split("://")[-1] or "Qatar Campus"
+    share_meta = ""
+    if make_card(card, retrieved, host, SITE / "share.png") and site_url:
+        share_meta = (f'<meta property="og:image" content="{esc(site_url)}/share.png">\n'
+                      '<meta property="og:image:width" content="1200">\n'
+                      '<meta property="og:image:height" content="630">\n'
+                      f'<meta property="og:url" content="{esc(site_url)}/">\n'
+                      '<meta name="twitter:card" content="summary_large_image">')
     description = cfg.get("meta_description", "")
     jsonld = {
         "@context": "https://schema.org", "@type": "Dataset",
@@ -439,6 +455,7 @@ def run() -> int:
         "DEAD_NOTE": esc(dead_note), "CONTACT": contact,
         "CHANGELOG": changelog, "COMMENTARY": commentary,
         "CREDIT": esc(cfg.get("footer_credit", "")),
+        "SHARE_META": share_meta,
     }.items():
         page = page.replace(f"@@{key}@@", value)
     if "@@" in page:

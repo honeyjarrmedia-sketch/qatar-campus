@@ -2,7 +2,7 @@
  "records": 137616,
  "featured_records": 20260,
  "other_records": 117356,
- "countries": 293,
+ "countries": 274,
  "year_range": [
   1942,
   2026
@@ -22,11 +22,11 @@
  "data_file_bytes": {
   "connections.json": 33371,
   "summary.json": 3259,
-  "records-csv.zip": 5115946,
-  "index.json": 17305,
-  "entity_countries.json": 168202,
+  "records-csv.zip": 5113933,
+  "index.json": 15968,
+  "entity_countries.json": 166462,
   "country/ (largest)": "united-kingdom.json 4,378,650",
-  "country/ (files)": 293
+  "country/ (files)": 274
  },
  "site_url_set": true,
  "contact_email_set": true

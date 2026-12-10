@@ -8,6 +8,10 @@
   "commentary_html": "",
   "changelog": [
     {
+      "date": "2026-12-10",
+      "text": "Spelling and formatting variants of the same country name (for example \"Bahamas (the)\" and \"Bahamas\") are now shown under one name. Link previews now show the Qatar headline figures."
+    },
+    {
       "date": "2026-12-09",
       "text": "First public release. Data refreshed from all three sources. England, Britain, Great Britain and United Kingdom filings shown together as United Kingdom. FARA payment reader corrected after spot checks against the filings: equal payments on different dates, and rows printed slightly out of line, are now counted."
     }

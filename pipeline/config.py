@@ -56,9 +56,35 @@ COUNTRY_MERGES = {
     "BRITAIN": "United Kingdom",
     "GREAT BRITAIN": "United Kingdom",
     "UNITED KINGDOM": "United Kingdom",
+    # Decided 2026-12-10: spelling and formatting variants of the same place
+    # are shown under one name. Historical or disputed names (USSR, Burma,
+    # Ceylon, Macedonia, Palestine, Zaire...) are NOT merged.
+    "ANTIGUA & BARBUDA": "Antigua and Barbuda",
+    "BAHAMAS (THE)": "Bahamas",
+    "BOSNIA & HERZEGOVINA": "Bosnia and Herzegovina",
+    "CAYMAN ISLANDS (THE)": "Cayman Islands",
+    "COTE D'IVOIRE": "Cote d'Ivoire",
+    "COTE D'IVOIRE (IVORY COAST)": "Cote d'Ivoire",
+    "GAMBIA, THE": "Gambia",
+    "KOREA, NORTH": "North Korea",
+    "KOREA, SOUTH": "South Korea",
+    "KOSOVA": "Kosovo",
+    "MACAO": "Macau",
+    "MARSHAL ISLANDS (THE)": "Marshall Islands",
+    "MOLDOVA, REPUBLIC OF": "Moldova",
+    "REPUBLIC OF SOUTH SUDAN": "South Sudan",
+    "ST. KITTS AND NEVIS": "Saint Kitts and Nevis",
+    "ST. VINCENT & THE GRENADINES": "Saint Vincent and the Grenadines",
+    "SUDAN (THE)": "Sudan",
+    "SYRIAN ARAB REPUBLIC": "Syria",
+    "THE NETHERLANDS": "Netherlands",
+    "TIMOR-LESTE (EAST TIMOR)": "Timor-Leste",
+    "VIRGIN ISLANDS (BRITISH)": "British Virgin Islands",
+    "USA": "United States",
 }
 # Display spelling for filed strings that title-casing would garble.
-COUNTRY_DISPLAY = {"USSR": "USSR"}
+COUNTRY_DISPLAY = {"USSR": "USSR", "CEYLON (SRI LANKA)": "Ceylon (Sri Lanka)",
+                   "MYANMAR (BURMA)": "Myanmar (Burma)"}
 
 # "all" keeps every country in the FARA bulk file in the database.
 # "featured" keeps only the five featured countries.

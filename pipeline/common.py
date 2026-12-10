@@ -157,7 +157,7 @@ def display_country(raw: str) -> str:
     """Name shown for a non-featured country string (see config.COUNTRY_MERGES)."""
     from . import config
     key = " ".join((raw or "").upper().split())
-    return config.COUNTRY_MERGES.get(key) or config.COUNTRY_DISPLAY.get(key) or title_country(raw)
+    return config.COUNTRY_MERGES.get(key) or config.COUNTRY_DISPLAY.get(key) or title_country(" ".join((raw or "").split()))
 
 
 def parse_mdy(value: str):
