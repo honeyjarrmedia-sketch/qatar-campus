@@ -1,0 +1,9 @@
+// Cloudflare Workers configuration: serves the prebuilt site/ folder as
+// static files. No code runs; the site is rebuilt by the Python pipeline.
+{
+  "name": "qatar-campus",
+  "compatibility_date": "2026-12-10",
+  "assets": {
+    "directory": "./site"
+  }
+}
