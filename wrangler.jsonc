@@ -3,6 +3,10 @@
 {
   "name": "qatar-campus",
   "compatibility_date": "2026-12-10",
+  // Served only at qatarcampus.com: no *.workers.dev or preview addresses,
+  // which would carry the account subdomain.
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./site"
   }
